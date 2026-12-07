@@ -1,24 +1,30 @@
 {
   "combos": [],
-  "lastUpdated": "2026-04-27T02:45:49.434Z",
+  "lastUpdated": "2026-12-07T16:00:00.000Z",
   "treatments": [
     {
       "id": "C0997F32-E8FA-445A-BFBE-2857961D90B0",
       "name": "DEXA test",
       "description": "",
-      "applicableDiseases": []
+      "applicableDiseases": [],
+      "nameEn": "DEXA test",
+      "descriptionEn": ""
     },
     {
       "applicableDiseases": [],
       "description": "",
       "id": "40F1FA2F-B09F-47D8-A1BE-8CBEEB417067",
-      "name": "發炎激素"
+      "name": "發炎激素",
+      "nameEn": "Inflammatory Cytokines",
+      "descriptionEn": ""
     },
     {
       "applicableDiseases": [],
       "description": "",
       "id": "A1BF6554-AB5B-4AED-9318-72A5E576629B",
-      "name": "去發炎"
+      "name": "去發炎",
+      "nameEn": "Anti-Inflammation",
+      "descriptionEn": ""
     },
     {
       "id": "8872ABAB-AD17-4EB1-9C90-E161BCF97B58",
@@ -31,7 +37,9 @@
         "關節炎",
         "圓形禿",
         "免疫失衡"
-      ]
+      ],
+      "nameEn": "Olumiant (Baricitinib)",
+      "descriptionEn": "Olumiant (generic name: Baricitinib, common brand name: Olumiant) is a small-molecule targeted immunomodulatory drug — in simple terms, a medication that can \"precisely shut off inflammatory signals.\" It was originally used to treat rheumatoid arthritis, and was later found to be effective for alopecia areata and moderate-to-severe atopic dermatitis.\nIt works by blocking the \"JAK enzyme\" signaling pathway inside cells, stopping faulty inflammatory responses.\nAlopecia areata: The immune system mistakenly attacks hair follicles. By suppressing this attack, Olumiant allows hair follicles to regenerate and the scalp to resume normal growth.\nAtopic dermatitis: Reduces the inflammatory factors that cause allergic reactions and itching, relieving skin discomfort.\nRheumatoid arthritis: Lowers the body's inflammatory response, improving joint pain and stiffness.\nCOVID-19: In some studies, when combined with other drugs, it has been shown to help reduce mortality risk or shorten recovery time in moderate-to-severe patients."
     },
     {
       "id": "1FBBF0AF-7CE6-47EC-8872-FE8B498667B9",
@@ -42,19 +50,25 @@
         "發炎",
         "免疫失衡",
         "癌症"
-      ]
+      ],
+      "nameEn": "TQ (Thymoquinone)",
+      "descriptionEn": "Thymoquinone is a compound extracted from the seeds of black seed (Nigella sativa). It is the core active ingredient responsible for the therapeutic effects of Black Seed Oil. It can be thought of as the natural \"repair agent\" of black seed, and due to its powerful antioxidant and anti-inflammatory properties, it is widely studied as a supportive treatment for inflammation and immune support, and is even being explored for its anti-cancer potential.\nPowerful anti-inflammatory: Acts like the body's \"fire extinguisher,\" helping to reduce chronic inflammation.\nPotent antioxidant: Clears free radicals from the body, slowing aging.\nImmune support: Helps balance and regulate the immune system.\nAnti-cancer research: Many studies show it can inhibit cancer cell proliferation and induce cancer cell apoptosis (programmed cell death)."
     },
     {
       "applicableDiseases": [],
       "description": "",
       "id": "DC7D5789-FEEB-4B83-A82A-3A5C7C45310C",
-      "name": "ID"
+      "name": "ID",
+      "nameEn": "ID",
+      "descriptionEn": ""
     },
     {
       "applicableDiseases": [],
       "description": "",
       "id": "1204F21D-57EB-48AC-B377-04BE04674E10",
-      "name": "ID+"
+      "name": "ID+",
+      "nameEn": "ID+",
+      "descriptionEn": ""
     },
     {
       "id": "1009FE8B-BBCB-4B98-90CC-FA100100C276",
@@ -68,7 +82,9 @@
         "神經疼痛",
         "關節炎",
         "骨質疏鬆"
-      ]
+      ],
+      "nameEn": "Interleukin-20 (IL-20)",
+      "descriptionEn": "Interleukin-20 (IL-20) is an inflammatory protein (cytokine) secreted by the human immune system. In simple terms, it acts as an \"inflammatory signal\" in the body — under normal conditions it helps repair tissue, but when secreted in excess, it behaves like a \"runaway\" messenger, causing chronic inflammation, tissue damage, and even triggering various diseases.\nRole (body messenger): IL-20 is involved in regulating cell differentiation, growth, and tissue repair.\nNegative effects (source of inflammation): Excess IL-20 triggers excessive inflammation and is a key contributor to autoimmune diseases.\nMain diseases involved:\nChronic arthritis and osteoporosis: It accelerates bone destruction, leading to bone loss and joint inflammation.\nCancer progression: Associated with cancer cell proliferation and metastasis (e.g., pancreatic cancer).\nChemotherapy-induced peripheral neuropathic pain: Chemotherapy drugs such as paclitaxel promote IL-20 secretion, which in turn causes tingling/stinging pain."
     },
     {
       "id": "BBB8D620-7D8E-4B64-9CCF-FDEC483D3A5F",
@@ -81,7 +97,9 @@
         "免疫風暴",
         "關節炎",
         "腸道問題"
-      ]
+      ],
+      "nameEn": "TNF-α",
+      "descriptionEn": "Tumor necrosis factor (TNF), formerly known as tumor necrosis factor-alpha (TNF-α) to distinguish it from tumor necrosis factor-beta, is a member of the tumor necrosis factor superfamily. It is a cytokine involved in systemic inflammation and is also one of the many cytokines that trigger the acute phase response. It is mainly secreted by macrophages, though several other cell types can also produce it.\nTNF-α acts as the immune system's \"commander-in-chief of inflammation\" or \"alarm signal.\" When the body encounters a bacterial infection, injury, or cancer cells, immune cells such as macrophages release TNF-α to signal the body to mount a defense, kill harmful cells, or initiate an inflammatory response.\nFunctions:\nLeader of the inflammatory response: It is one of the primary substances that trigger inflammation in the body, rapidly mobilizing immune cells to fight invaders.\nTumor killer: Despite its name (\"tumor necrosis\"), it was first discovered because it could directly kill or cause necrosis in tumor cells — hence its name.\nRegulating cell life and death: Besides fighting cancer, it also helps drive apoptosis (programmed cell death) and tissue repair.\nRelated diseases:\nTNF-α protects the body under normal conditions, but if the body produces too much for too long, it turns into \"chronic inflammation,\" damaging healthy tissue.\nCulprit in autoimmune diseases: It is a core driver of chronic inflammatory diseases such as rheumatoid arthritis, Crohn's disease (intestinal inflammation), and psoriasis.\nCachexia factor: High concentrations of TNF-α can cause severe fever and progressive weight loss, which is why it is also called \"cachectin.\"\nSummary:\nTNF-α functions like the immune system's alarm system — normally a guardian, but once it runs out of control (excessive concentration), it becomes the main culprit behind chronic inflammation. Many current \"biologic\" treatments for autoimmune diseases target \"TNF-α inhibition\" (anti-TNF therapy), essentially turning down the volume on this alarm to reduce the inflammatory response."
     },
     {
       "id": "BF02C707-D31C-4A96-A2C8-22506C16CFC5",
@@ -94,7 +112,9 @@
         "癌症",
         "腫瘤",
         "紅斑性狼瘡"
-      ]
+      ],
+      "nameEn": "Dihydroartemisinin (DHA)",
+      "descriptionEn": "Dihydroartemisinin (DHA) is the active metabolite of all artemisinin-class drugs (including artemisinin, artesunate, artemether, etc.), and is itself also used as a drug. Dihydroartemisinin is a semi-synthetic derivative of artemisinin and is widely used as an intermediate for other artemisinin derivatives. It is mainly used as a highly effective antimalarial drug and is being explored as a potential antitumor agent.\nClinically, it is mainly used to treat various forms of malaria, and is also being studied as an antitumor agent (inducing cancer cell apoptosis and autophagy).\nMechanism of action: Inducing apoptosis and autophagy\nHighly active metabolite: Dihydroartemisinin is the active metabolite of artemisinin in the body, with antimalarial efficacy about 10 times higher than artemisinin, and it also shows strong inhibitory effects on various cancer cells.\nInducing cancer cell apoptosis: Dihydroartemisinin arrests cancer cells at specific points in the cell cycle (such as the G0/G1 or G2/M phase), triggering apoptosis, causing the cancer cells to shrink, their cytoplasm to condense, and to fragment.\nAutophagy: Dihydroartemisinin can activate cellular autophagy, a process in which cells self-digest components to either sustain survival or progress toward death. In the anticancer process, this often results in internal cancer cell structures being \"cleared out\" by the cell itself.\nAntitumor \"bleaching\" effect (in vitro experiments)\nInducing cancer cell apoptosis: In flow cytometry–based in vitro experiments, dihydroartemisinin applied to human breast cancer cells (MCF7) or leukemia cells (such as K562) significantly increases the proportion of cells in the subG1 (apoptotic) phase, inhibiting cancer cell proliferation, which morphologically appears as a reduction in cell colonies and a \"bleaching\" (paling) effect.\nTreatment of highly variable diseases: Current research suggests dihydroartemisinin has a unique effect on lupus erythematosus (SLE), an effect also based on clearing specific disease-causing cells."
     }
   ],
   "version": "1.0"

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-05-18T12:53:40Z",
+  "lastUpdated": "2026-12-07T16:00:00.000Z",
   "symptoms": [
     {
       "id": "cough",
@@ -37,7 +37,29 @@
             "肺"
           ],
           "treatmentNotes": "腎上腺 + 氣管周圍肌肉 + Piezo1",
-          "notes": "Check 懸壅垂、扁桃腺、頸部淋巴結、食道、甲狀腺等。病毒細菌在人體內1天之後常常會進入脊髓。"
+          "notes": "Check 懸壅垂、扁桃腺、頸部淋巴結、食道、甲狀腺等。病毒細菌在人體內1天之後常常會進入脊髓。",
+          "categoryEn": "Bacterial infection",
+          "descriptionEn": "Bacterial infection of the trachea or respiratory tract",
+          "pathogensEn": [
+            "Staphylococcus",
+            "Group A Streptococcus",
+            "Streptococcus pneumoniae",
+            "Haemophilus influenzae",
+            "Chlamydophila pneumoniae",
+            "Mycoplasma",
+            "Staphylococcus aureus",
+            "Moraxella catarrhalis",
+            "Klebsiella",
+            "Pseudomonas aeruginosa"
+          ],
+          "bodyPartsEn": [
+            "Trachea",
+            "Bronchi",
+            "Alveoli",
+            "Lungs"
+          ],
+          "treatmentNotesEn": "Adrenal glands + muscles around the trachea + Piezo1",
+          "notesEn": "Check the uvula, tonsils, cervical lymph nodes, esophagus, thyroid, etc. Viruses and bacteria often spread into the spinal cord after about 1 day in the body."
         },
         {
           "id": "cough_virus",
@@ -65,7 +87,32 @@
             "支氣管"
           ],
           "treatmentNotes": "確認感染部位，加上發炎4訊號（愛滅炎、發炎激素、去發炎、DEXA）",
-          "notes": "2025主要流行流感A H3N2 與 H1N1。病毒感染後常進入脊髓，需 check 脊髓、脊髓液、周遭肌肉筋膜。"
+          "notes": "2025主要流行流感A H3N2 與 H1N1。病毒感染後常進入脊髓，需 check 脊髓、脊髓液、周遭肌肉筋膜。",
+          "categoryEn": "Viral infection",
+          "descriptionEn": "Viral infection of the respiratory system",
+          "pathogensEn": [
+            "Rhinovirus",
+            "Adenovirus",
+            "Influenza A H3N2",
+            "Influenza A H1N1",
+            "H5N1",
+            "Influenza B",
+            "Covid",
+            "Parainfluenza virus",
+            "Respiratory syncytial virus (RSV)",
+            "Coxsackievirus",
+            "Enterovirus"
+          ],
+          "bodyPartsEn": [
+            "Respiratory system",
+            "Throat",
+            "Tonsils",
+            "Nervous system",
+            "Lungs",
+            "Bronchi"
+          ],
+          "treatmentNotesEn": "Confirm the site of infection, plus the 4 inflammation signals (AiMieYan [\"love conquers inflammation\"], inflammatory hormones, de-inflammation, DEXA)",
+          "notesEn": "In 2025 the dominant circulating strains were Influenza A H3N2 and H1N1. Viruses and bacteria often spread into the spinal cord afterward; check the spinal cord, spinal fluid, and surrounding muscle fascia."
         },
         {
           "id": "cough_allergy",
@@ -85,7 +132,24 @@
             "肺泡"
           ],
           "treatmentNotes": "腎上腺 + Piezo1 + 部位 + 發炎訊號組合。固定時間發作要加上腎上腺。",
-          "notes": "沒有其他感染源，且過敏症狀在特定時間出現（早上起床、下午、晚上入眠前）時，加腎上腺 + Piezo1。"
+          "notes": "沒有其他感染源，且過敏症狀在特定時間出現（早上起床、下午、晚上入眠前）時，加腎上腺 + Piezo1。",
+          "categoryEn": "Allergy",
+          "descriptionEn": "Allergens irritate the respiratory tract and trigger coughing",
+          "pathogensEn": [
+            "Dust",
+            "Dust mites",
+            "Large swings in temperature and humidity",
+            "Smoke",
+            "Pollen",
+            "Cat/dog fur"
+          ],
+          "bodyPartsEn": [
+            "Bronchi",
+            "Trachea",
+            "Alveoli"
+          ],
+          "treatmentNotesEn": "Adrenal glands + Piezo1 + affected site + combination of inflammation signals. If symptoms occur at a fixed time, add adrenal glands.",
+          "notesEn": "When there is no other source of infection and allergy symptoms occur at specific times (on waking in the morning, in the afternoon, before falling asleep at night), add adrenal glands + Piezo1."
         },
         {
           "id": "cough_asthma",
@@ -98,7 +162,17 @@
             "支氣管內的肌肉"
           ],
           "treatmentNotes": "治療支氣管 & 肺泡，支氣管內的肌肉發炎，清除黏液",
-          "notes": "卡在支氣管跟肺泡內的黏液也可能是喘的原因。"
+          "notes": "卡在支氣管跟肺泡內的黏液也可能是喘的原因。",
+          "categoryEn": "Asthma",
+          "descriptionEn": "Inflammation of the muscles in the bronchi and alveoli, or mucus buildup",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Bronchi",
+            "Alveoli",
+            "Muscles within the bronchi"
+          ],
+          "treatmentNotesEn": "Treat the bronchi & alveoli, inflammation of the muscles within the bronchi, clear mucus",
+          "notesEn": "Mucus trapped in the bronchi and alveoli may also be a cause of wheezing."
         },
         {
           "id": "cough_mycoplasma",
@@ -113,8 +187,30 @@
             "上呼吸道"
           ],
           "treatmentNotes": "針對肺部與支氣管感染部位治療，加上發炎4訊號",
-          "notes": "2026年春季仍在流行。又稱「走路的肺炎」，特徵為久咳不癒、乾咳。"
+          "notes": "2026年春季仍在流行。又稱「走路的肺炎」，特徵為久咳不癒、乾咳。",
+          "categoryEn": "Mycoplasma infection",
+          "descriptionEn": "Mycoplasma pneumoniae infection causing persistent coughing",
+          "pathogensEn": [
+            "Mycoplasma pneumoniae"
+          ],
+          "bodyPartsEn": [
+            "Lungs",
+            "Bronchi",
+            "Upper respiratory tract"
+          ],
+          "treatmentNotesEn": "Treat the infected sites in the lungs and bronchi, plus the 4 inflammation signals",
+          "notesEn": "Still circulating in spring 2026. Also known as \"walking pneumonia,\" characterized by a long-lasting, dry cough."
         }
+      ],
+      "nameEn": "Cough",
+      "aliasesEn": [
+        "Cough",
+        "Dry cough",
+        "Phlegm/mucus",
+        "Can't stop coughing",
+        "Coughing all the time",
+        "Coughing nonstop",
+        "Night cough"
       ]
     },
     {
@@ -139,8 +235,26 @@
             "腎上腺"
           ],
           "treatmentNotes": "針對氣管、支氣管、肺泡，加上腎上腺、PIEZO1、發炎整套，還有寫上「溫度&濕度差距大」或其他可能過敏原因",
-          "notes": ""
+          "notes": "",
+          "categoryEn": "Allergy and adrenal glands",
+          "descriptionEn": "Nighttime drop in adrenaline worsens symptoms",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Trachea",
+            "Bronchi",
+            "Alveoli",
+            "Adrenal glands"
+          ],
+          "treatmentNotesEn": "Target the trachea, bronchi, and alveoli, plus the full adrenal gland + PIEZO1 + inflammation protocol, and note \"large swings in temperature & humidity\" or other possible allergy triggers",
+          "notesEn": ""
         }
+      ],
+      "nameEn": "Cough at Night",
+      "aliasesEn": [
+        "Night cough",
+        "Coughing while sleeping",
+        "Coughing at midnight",
+        "Coughing at night"
       ]
     },
     {
@@ -165,7 +279,17 @@
             "腺樣體"
           ],
           "treatmentNotes": "鼻竇可以從圖中的區域抓，看哪裡有發炎",
-          "notes": "鼻子要抓三個部位：鼻腔、鼻黏膜、腺樣體。"
+          "notes": "鼻子要抓三個部位：鼻腔、鼻黏膜、腺樣體。",
+          "categoryEn": "Inflammation",
+          "descriptionEn": "Inflammation of the nasal mucosa and adenoids",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Nasal cavity",
+            "Nasal mucosa",
+            "Adenoids"
+          ],
+          "treatmentNotesEn": "The sinuses can be identified from the regions in the diagram to see where inflammation is present",
+          "notesEn": "Three sites to check in the nose: the nasal cavity, nasal mucosa, and adenoids."
         },
         {
           "id": "nasal_sinusitis",
@@ -185,7 +309,24 @@
             "蝶竇"
           ],
           "treatmentNotes": "抓鼻竇的位置一個個治療（額頭也有鼻竇）",
-          "notes": ""
+          "notes": "",
+          "categoryEn": "Sinusitis",
+          "descriptionEn": "Infection and inflammation of the sinuses",
+          "pathogensEn": [
+            "Group A Streptococcus",
+            "Streptococcus pneumoniae",
+            "Haemophilus influenzae",
+            "Staphylococcus aureus"
+          ],
+          "bodyPartsEn": [
+            "Sinuses",
+            "Frontal sinus",
+            "Maxillary sinus",
+            "Ethmoid sinus",
+            "Sphenoid sinus"
+          ],
+          "treatmentNotesEn": "Identify each sinus location and treat them one by one (there are sinuses in the forehead too)",
+          "notesEn": ""
         },
         {
           "id": "nasal_allergy",
@@ -207,8 +348,35 @@
             "腺樣體"
           ],
           "treatmentNotes": "固定時間發作加腎上腺。治療過敏原 + 腎上腺 + 部位 + 發炎訊號組合",
-          "notes": "鼻子通常在一定的時間有問題（一早起來、下午午飯之後），要加上腎上腺做測試。"
+          "notes": "鼻子通常在一定的時間有問題（一早起來、下午午飯之後），要加上腎上腺做測試。",
+          "categoryEn": "Allergy",
+          "descriptionEn": "Allergens trigger a reaction in the nasal cavity",
+          "pathogensEn": [
+            "Dust",
+            "Dust mites",
+            "Smoke",
+            "Pollen",
+            "Hot/cold temperature swings",
+            "Cat/dog fur",
+            "Fabric",
+            "Light"
+          ],
+          "bodyPartsEn": [
+            "Nasal cavity",
+            "Nasal mucosa",
+            "Adenoids"
+          ],
+          "treatmentNotesEn": "If symptoms occur at a fixed time, add adrenal glands. Treat the allergen + adrenal glands + affected site + combination of inflammation signals",
+          "notesEn": "The nose usually has problems at certain times (right after waking in the morning, after lunch in the afternoon); add adrenal glands when testing."
         }
+      ],
+      "nameEn": "Nasal Congestion",
+      "aliasesEn": [
+        "Stuffy nose",
+        "Blocked-up nose",
+        "Nose won't clear",
+        "Nose is blocked",
+        "Blocked up"
       ]
     },
     {
@@ -237,7 +405,22 @@
             "呼吸系統"
           ],
           "treatmentNotes": "Check 所有鼻竇、腦、呼吸系統是否有細菌感染",
-          "notes": ""
+          "notes": "",
+          "categoryEn": "Bacterial infection",
+          "descriptionEn": "Bacterial infection of the sinuses, brain, or respiratory system",
+          "pathogensEn": [
+            "Group A Streptococcus",
+            "Streptococcus pneumoniae",
+            "Haemophilus influenzae",
+            "Staphylococcus aureus"
+          ],
+          "bodyPartsEn": [
+            "Sinuses",
+            "Brain",
+            "Respiratory system"
+          ],
+          "treatmentNotesEn": "Check all sinuses, the brain, and the respiratory system for bacterial infection",
+          "notesEn": ""
         },
         {
           "id": "headache_vascular",
@@ -249,8 +432,24 @@
             "血管"
           ],
           "treatmentNotes": "Check 血管發炎，加上發炎4訊號",
-          "notes": ""
+          "notes": "",
+          "categoryEn": "Vascular inflammation",
+          "descriptionEn": "Inflammation of blood vessels in the brain causes headaches",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Cerebral blood vessels",
+            "Blood vessels"
+          ],
+          "treatmentNotesEn": "Check for vascular inflammation, plus the 4 inflammation signals",
+          "notesEn": ""
         }
+      ],
+      "nameEn": "Headache",
+      "aliasesEn": [
+        "Headache",
+        "Head really hurts",
+        "Migraine",
+        "Head feels swollen/bloated"
       ]
     },
     {
@@ -275,7 +474,16 @@
             "松果體"
           ],
           "treatmentNotes": "處理「自身目前處於的環境破壞了安全感的需求」+ 杏仁核+發炎+血清素 + 松果體+發炎+血清素+褪黑激素",
-          "notes": ""
+          "notes": "",
+          "categoryEn": "Psychological/emotional",
+          "descriptionEn": "The environment undermines the need for a sense of safety",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Amygdala",
+            "Pineal gland"
+          ],
+          "treatmentNotesEn": "Address \"the current environment undermining the need for a sense of safety\" + amygdala + inflammation + serotonin + pineal gland + inflammation + serotonin + melatonin",
+          "notesEn": ""
         },
         {
           "id": "insomnia_pineal",
@@ -287,8 +495,26 @@
             "杏仁核"
           ],
           "treatmentNotes": "松果體 + 發炎4訊號 + 血清素 + 褪黑激素，全放一起治療",
-          "notes": ""
+          "notes": "",
+          "categoryEn": "Pineal gland inflammation",
+          "descriptionEn": "Inflammation of the pineal gland affects serotonin and melatonin",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Pineal gland",
+            "Amygdala"
+          ],
+          "treatmentNotesEn": "Treat the pineal gland + the 4 inflammation signals + serotonin + melatonin all together",
+          "notesEn": ""
         }
+      ],
+      "nameEn": "Poor Sleep",
+      "aliasesEn": [
+        "Insomnia",
+        "Can't fall asleep",
+        "Poor sleep",
+        "Trouble falling asleep",
+        "Poor sleep quality",
+        "Light sleep"
       ]
     },
     {
@@ -314,7 +540,17 @@
             "腎上腺"
           ],
           "treatmentNotes": "睡覺3-4點會醒，HHV7 引發，針對腎上腺素治療",
-          "notes": ""
+          "notes": "",
+          "categoryEn": "Viral infection",
+          "descriptionEn": "HHV7 triggers adrenaline dysregulation",
+          "pathogensEn": [
+            "Human herpesvirus 7 (HHV7)"
+          ],
+          "bodyPartsEn": [
+            "Adrenal glands"
+          ],
+          "treatmentNotesEn": "Waking at 3-4am during sleep, triggered by HHV7; treat by targeting adrenaline",
+          "notesEn": ""
         },
         {
           "id": "wake_emf",
@@ -327,7 +563,17 @@
             "腦"
           ],
           "treatmentNotes": "這是一種「過敏」現象，腦子在那時候針對較弱的 electromagnetic field 敏感",
-          "notes": "身體哪裡發炎比較久的地方，可能在每天特定時間發作。"
+          "notes": "身體哪裡發炎比較久的地方，可能在每天特定時間發作。",
+          "categoryEn": "Allergy",
+          "descriptionEn": "Sensitivity to electromagnetic fields at specific times",
+          "pathogensEn": [
+            "electromagnetic field"
+          ],
+          "bodyPartsEn": [
+            "Brain"
+          ],
+          "treatmentNotesEn": "This is a kind of \"allergy\" phenomenon — the brain becomes sensitive to even weak electromagnetic fields at that time",
+          "notesEn": "Wherever in the body has had longer-lasting inflammation may flare up at a specific time each day."
         },
         {
           "id": "wake_adrenal",
@@ -340,8 +586,27 @@
             "杏仁核"
           ],
           "treatmentNotes": "腎上腺素 + 松果體 + 血清素 + 褪黑激素 + 杏仁核",
-          "notes": ""
+          "notes": "",
+          "categoryEn": "Adrenal glands",
+          "descriptionEn": "Imbalance of adrenaline and neurotransmitters",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Adrenal glands",
+            "Pineal gland",
+            "Amygdala"
+          ],
+          "treatmentNotesEn": "Adrenaline + pineal gland + serotonin + melatonin + amygdala",
+          "notesEn": ""
         }
+      ],
+      "nameEn": "Waking Up at Night",
+      "aliasesEn": [
+        "Waking up in the middle of the night",
+        "Waking up in the early hours",
+        "Waking at 3am",
+        "Waking at 4am",
+        "Waking up mid-sleep",
+        "Waking at a fixed time"
       ]
     },
     {
@@ -363,8 +628,23 @@
             "大腦"
           ],
           "treatmentNotes": "大腦內的 TRPV1 或 TRPV3 蛋白異常。甲狀腺荷爾蒙 Triiodothyronine 過敏。甲狀腺本身免疫系統問題。",
-          "notes": "腎上腺過度疲乏，皮質醇(Cortisol)。抓腦幹一路下來整個脊椎神經走到皮膚，加上 TRPV3。"
+          "notes": "腎上腺過度疲乏，皮質醇(Cortisol)。抓腦幹一路下來整個脊椎神經走到皮膚，加上 TRPV3。",
+          "categoryEn": "Protein abnormality",
+          "descriptionEn": "Abnormal TRPV proteins in the brain affect body temperature regulation",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Brain"
+          ],
+          "treatmentNotesEn": "Abnormal TRPV1 or TRPV3 proteins in the brain. Allergy to the thyroid hormone triiodothyronine. An autoimmune problem within the thyroid itself.",
+          "notesEn": "Adrenal fatigue/exhaustion, cortisol. Trace from the brainstem down through the entire spinal nerve pathway to the skin, plus TRPV3."
         }
+      ],
+      "nameEn": "Waking Up Hot at Night",
+      "aliasesEn": [
+        "Feeling too hot while sleeping",
+        "Waking up feeling hot",
+        "Body temperature regulation",
+        "Night sweats"
       ]
     },
     {
@@ -391,7 +671,18 @@
             "臀部"
           ],
           "treatmentNotes": "發炎四訊號 + SDE止痛藥 + 消炎止痛藥。找骨頭位置看有沒有發炎，或肌肉部位是否有發炎。",
-          "notes": "通常腿痠是因為腰跟臀部的問題。抓腰部脊椎的神經延伸到大腿前面酸痛的地方。"
+          "notes": "通常腿痠是因為腰跟臀部的問題。抓腰部脊椎的神經延伸到大腿前面酸痛的地方。",
+          "categoryEn": "Inflammation",
+          "descriptionEn": "Inflammation of bone or muscle, usually originating from issues in the lower back or hips",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Bone",
+            "Muscle",
+            "Lower back",
+            "Hips/buttocks"
+          ],
+          "treatmentNotesEn": "The 4 inflammation signals + SDE painkillers + anti-inflammatory painkillers. Locate the bone to check for inflammation, or check whether the muscle area is inflamed.",
+          "notesEn": "Leg soreness is usually due to issues in the lower back and hips. Trace the nerves from the lumbar spine extending to the sore area at the front of the thigh."
         },
         {
           "id": "leg_nerve",
@@ -405,8 +696,28 @@
             "膀胱"
           ],
           "treatmentNotes": "交感神經 T10 到 L2 + 副交感神經 S2 到 S4 + 子宮跟膀胱，搭配起來找感染以及發炎",
-          "notes": ""
+          "notes": "",
+          "categoryEn": "Nerves",
+          "descriptionEn": "Issues with the sympathetic and parasympathetic nerves",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Sympathetic nerves T10-L2",
+            "Parasympathetic nerves S2-S4",
+            "Uterus",
+            "Bladder"
+          ],
+          "treatmentNotesEn": "Sympathetic nerves T10 to L2 + parasympathetic nerves S2 to S4 + the uterus and bladder, combined to look for infection and inflammation",
+          "notesEn": ""
         }
+      ],
+      "nameEn": "Sore Legs",
+      "aliasesEn": [
+        "Sore legs",
+        "Sore feet",
+        "Aching legs",
+        "Sore thighs",
+        "Sore calves",
+        "Weak legs"
       ]
     },
     {
@@ -428,8 +739,23 @@
             "大腿神經"
           ],
           "treatmentNotes": "腎上腺素 + 薦椎神經（一路連結到大腿神經）+ 生理時鐘 (circadian rhythm)",
-          "notes": ""
+          "notes": "",
+          "categoryEn": "Adrenal glands and nerves",
+          "descriptionEn": "Related to adrenaline, sacral nerves, and the circadian rhythm",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Adrenal glands",
+            "Sacral nerves",
+            "Thigh nerves"
+          ],
+          "treatmentNotesEn": "Adrenaline + sacral nerves (connecting all the way to the thigh nerves) + circadian rhythm",
+          "notesEn": ""
         }
+      ],
+      "nameEn": "Waking at Night with Sore Thighs",
+      "aliasesEn": [
+        "Sore legs at night",
+        "Sore legs while sleeping"
       ]
     },
     {
@@ -455,8 +781,27 @@
             "延腦"
           ],
           "treatmentNotes": "發炎四訊號加上感染源治療上述部位。",
-          "notes": "即使感染移除後，症狀可能持續1-2天，因為免疫系統需要完成整個循環，T cells 轉成 memory T cells 需要此過程。"
+          "notes": "即使感染移除後，症狀可能持續1-2天，因為免疫系統需要完成整個循環，T cells 轉成 memory T cells 需要此過程。",
+          "categoryEn": "Systemic inflammation",
+          "descriptionEn": "Inflammation of nerves, arteries and veins, and the medulla throughout the body",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Nerves throughout the body",
+            "Arteries",
+            "Veins",
+            "Medulla oblongata"
+          ],
+          "treatmentNotesEn": "The 4 inflammation signals plus the source of infection, to treat the sites above.",
+          "notesEn": "Even after the infection is cleared, symptoms may persist for 1-2 days, because the immune system needs to complete its full cycle — this process is required for T cells to convert into memory T cells."
         }
+      ],
+      "nameEn": "Fever",
+      "aliasesEn": [
+        "Running a fever",
+        "High body temperature",
+        "Spiking a fever",
+        "High fever",
+        "Low-grade fever"
       ]
     },
     {
@@ -494,7 +839,27 @@
             "胃"
           ],
           "treatmentNotes": "抓食物本身（通常帶著細菌），抓腸道，加上中樞神經、腦、脊椎連接到腦的脊髓",
-          "notes": "也檢查大腸 gut。"
+          "notes": "也檢查大腸 gut。",
+          "categoryEn": "Bacterial infection",
+          "descriptionEn": "Bacterial enteritis from ingesting food or water contaminated with pathogens",
+          "pathogensEn": [
+            "Vibrio parahaemolyticus",
+            "Salmonella",
+            "Pathogenic E. coli",
+            "Staphylococcus aureus",
+            "Bacillus cereus",
+            "Vibrio cholerae",
+            "Paratyphoid bacteria (Salmonella paratyphi)",
+            "Bacillus cereus",
+            "Helicobacter pylori"
+          ],
+          "bodyPartsEn": [
+            "Intestines",
+            "Colon",
+            "Stomach"
+          ],
+          "treatmentNotesEn": "Identify the food itself (usually the carrier of bacteria), identify the intestines, plus the central nervous system, brain, and the spinal cord connecting the spine to the brain",
+          "notesEn": "Also check the colon/gut."
         },
         {
           "id": "gi_virus",
@@ -509,7 +874,19 @@
             "胃"
           ],
           "treatmentNotes": "同細菌感染處理方式",
-          "notes": "2026年春季諾羅病毒大流行，佔腹瀉就診 >80%。2-3月為好發月份，傳染力強，低病毒量即可致病，潛伏期約10-50小時。"
+          "notes": "2026年春季諾羅病毒大流行，佔腹瀉就診 >80%。2-3月為好發月份，傳染力強，低病毒量即可致病，潛伏期約10-50小時。",
+          "categoryEn": "Viral infection",
+          "descriptionEn": "Viral gastroenteritis",
+          "pathogensEn": [
+            "Norovirus",
+            "Rotavirus"
+          ],
+          "bodyPartsEn": [
+            "Intestines",
+            "Stomach"
+          ],
+          "treatmentNotesEn": "Same approach as for bacterial infection",
+          "notesEn": "In spring 2026, a norovirus outbreak accounted for over 80% of diarrhea-related clinic visits. February-March are peak months; it is highly contagious, a low viral load is enough to cause illness, and the incubation period is about 10-50 hours."
         },
         {
           "id": "gi_food_poisoning",
@@ -529,8 +906,36 @@
             "脊髓"
           ],
           "treatmentNotes": "抓食物本身，通常帶著細菌，抓腸道，然後加上中樞神經、腦、脊椎連接到腦的脊髓",
-          "notes": ""
+          "notes": "",
+          "categoryEn": "Food poisoning",
+          "descriptionEn": "Food carrying pathogens causes poisoning",
+          "pathogensEn": [
+            "Salmonella",
+            "Vibrio parahaemolyticus",
+            "Pathogenic E. coli",
+            "Staphylococcus aureus",
+            "Bacillus cereus"
+          ],
+          "bodyPartsEn": [
+            "Intestines",
+            "Central nervous system",
+            "Brain",
+            "Spinal cord"
+          ],
+          "treatmentNotesEn": "Identify the food itself, usually the carrier of bacteria, identify the intestines, then add the central nervous system, brain, and the spinal cord connecting the spine to the brain",
+          "notesEn": ""
         }
+      ],
+      "nameEn": "Upset Stomach",
+      "aliasesEn": [
+        "Having diarrhea",
+        "Diarrhea",
+        "Gastroenteritis",
+        "Stomachache",
+        "GI tract infection",
+        "Vomiting and diarrhea",
+        "Vomiting",
+        "Stomach pain"
       ]
     },
     {
@@ -569,8 +974,40 @@
             "膀胱"
           ],
           "treatmentNotes": "針對感染部位加上發炎4訊號治療",
-          "notes": ""
+          "notes": "",
+          "categoryEn": "Bacterial infection",
+          "descriptionEn": "Bacterial infection of the urinary tract",
+          "pathogensEn": [
+            "E. coli",
+            "Klebsiella",
+            "Staphylococcus saprophyticus",
+            "Pseudomonas aeruginosa",
+            "Enterococcus faecalis",
+            "Proteus",
+            "Staphylococcus aureus",
+            "Chlamydia",
+            "Mycoplasma",
+            "Candida albicans",
+            "Ureaplasma urealyticum",
+            "Neisseria gonorrhoeae"
+          ],
+          "bodyPartsEn": [
+            "Urethra",
+            "Bladder"
+          ],
+          "treatmentNotesEn": "Treat the infected site plus the 4 inflammation signals",
+          "notesEn": ""
         }
+      ],
+      "nameEn": "Urinary Tract Infection",
+      "aliasesEn": [
+        "Bladder inflammation",
+        "Urethral infection",
+        "Urinary tract infection",
+        "Painful urination",
+        "Frequent urination",
+        "Urethritis",
+        "Cystitis"
       ]
     },
     {
@@ -597,7 +1034,19 @@
             "牙根"
           ],
           "treatmentNotes": "往深層的牙齦、神經、血管、甚至到鼻竇邊緣。有時候是在血液裡面、牙齒內部的血液。",
-          "notes": "從牙齦、神經、血管找感染物，測試病毒、細菌、黴菌、寄生蟲。有時候不一定有感染物，可能只是純粹發炎。"
+          "notes": "從牙齦、神經、血管找感染物，測試病毒、細菌、黴菌、寄生蟲。有時候不一定有感染物，可能只是純粹發炎。",
+          "categoryEn": "Bacterial infection",
+          "descriptionEn": "Porphyromonas gingivalis in the mouth causes periodontal disease",
+          "pathogensEn": [
+            "Porphyromonas gingivalis",
+            "Periodontal bacteria"
+          ],
+          "bodyPartsEn": [
+            "Gums",
+            "Tooth roots"
+          ],
+          "treatmentNotesEn": "Go deeper into the gums, nerves, blood vessels, and even to the edge of the sinuses. Sometimes it's in the blood — the blood inside the tooth itself.",
+          "notesEn": "Look for the infectious agent in the gums, nerves, and blood vessels, testing for viruses, bacteria, fungi, and parasites. Sometimes there isn't necessarily an infectious agent — it may simply be pure inflammation."
         },
         {
           "id": "gum_pregnancy",
@@ -608,8 +1057,24 @@
             "牙齦"
           ],
           "treatmentNotes": "血液中的黃體素高或是雌激素導致",
-          "notes": "如果懷孕，那可能是妊娠牙周病。"
+          "notes": "如果懷孕，那可能是妊娠牙周病。",
+          "categoryEn": "Hormonal",
+          "descriptionEn": "Pregnancy-induced periodontal disease",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Gums"
+          ],
+          "treatmentNotesEn": "Caused by elevated progesterone or estrogen in the blood",
+          "notesEn": "If pregnant, this may be pregnancy-related periodontal disease."
         }
+      ],
+      "nameEn": "Gum Inflammation",
+      "aliasesEn": [
+        "Swollen gums",
+        "Gum pain",
+        "Periodontal disease",
+        "Bleeding gums",
+        "Swollen, painful gums"
       ]
     },
     {
@@ -632,8 +1097,24 @@
             "神經"
           ],
           "treatmentNotes": "Check 病毒感染，牙齦內部神經是否有感染",
-          "notes": ""
+          "notes": "",
+          "categoryEn": "Infection",
+          "descriptionEn": "Viral infection or infection of the nerves inside the gums",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Jaw",
+            "Gums",
+            "Nerves"
+          ],
+          "treatmentNotesEn": "Check for viral infection, whether the nerves inside the gums are infected",
+          "notesEn": ""
         }
+      ],
+      "nameEn": "Jaw Pain When Pressed",
+      "aliasesEn": [
+        "Chin pain",
+        "Jaw pain",
+        "TMJ (jaw joint) pain"
       ]
     },
     {
@@ -656,8 +1137,24 @@
             "鼻腔"
           ],
           "treatmentNotes": "治療鼻腔 + 腎上腺",
-          "notes": "另外就是鼻腔睡眠期間腎上腺素不足導致鼻腔內腫脹。舌根退化可用 anti-age 治療。"
+          "notes": "另外就是鼻腔睡眠期間腎上腺素不足導致鼻腔內腫脹。舌根退化可用 anti-age 治療。",
+          "categoryEn": "Allergy",
+          "descriptionEn": "Allergic to CO2",
+          "pathogensEn": [
+            "CO2"
+          ],
+          "bodyPartsEn": [
+            "Nasal cavity"
+          ],
+          "treatmentNotesEn": "Treat the nasal cavity + adrenal glands",
+          "notesEn": "Also, insufficient adrenaline in the nasal cavity during sleep causes swelling inside the nose. Tongue base degeneration can be treated with anti-aging treatment."
         }
+      ],
+      "nameEn": "Snoring",
+      "aliasesEn": [
+        "Snoring",
+        "Snoring during sleep",
+        "Snoring sounds"
       ]
     },
     {
@@ -680,8 +1177,24 @@
             "腎上腺"
           ],
           "treatmentNotes": "腎上腺 + 喉嚨 + Piezo1",
-          "notes": ""
+          "notes": "",
+          "categoryEn": "Adrenal-related",
+          "descriptionEn": "Insufficient adrenaline causes throat sensitivity",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Throat",
+            "Adrenal glands"
+          ],
+          "treatmentNotesEn": "Adrenal glands + throat + Piezo1",
+          "notesEn": ""
         }
+      ],
+      "nameEn": "Itchy Throat",
+      "aliasesEn": [
+        "Scratchy throat",
+        "Throat discomfort",
+        "Itchy throat during sleep",
+        "Dry, itchy throat"
       ]
     },
     {
@@ -705,8 +1218,25 @@
             "支氣管內的肌肉"
           ],
           "treatmentNotes": "治療支氣管 & 肺泡，支氣管內的肌肉發炎。清除卡在支氣管跟肺泡內的黏液。",
-          "notes": ""
+          "notes": "",
+          "categoryEn": "Bronchial inflammation",
+          "descriptionEn": "Inflammation of the muscles in the bronchi and alveoli, or mucus buildup",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Bronchi",
+            "Alveoli",
+            "Muscles within the bronchi"
+          ],
+          "treatmentNotesEn": "Treat the bronchi & alveoli, inflammation of the muscles within the bronchi. Clear the mucus trapped in the bronchi and alveoli.",
+          "notesEn": ""
         }
+      ],
+      "nameEn": "Wheezing",
+      "aliasesEn": [
+        "Asthma",
+        "Difficulty breathing",
+        "Breathless",
+        "Wheezy"
       ]
     },
     {
@@ -728,7 +1258,15 @@
             "上呼吸道"
           ],
           "treatmentNotes": "測試各種過敏原",
-          "notes": "有感冒跡象：過敏、細菌、病毒、黴菌感染與氣喘都有可能。"
+          "notes": "有感冒跡象：過敏、細菌、病毒、黴菌感染與氣喘都有可能。",
+          "categoryEn": "Allergy",
+          "descriptionEn": "Allergic reactions that resemble a cold",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Upper respiratory tract"
+          ],
+          "treatmentNotesEn": "Test for various allergens",
+          "notesEn": "With signs of a cold, the cause could be allergy, bacterial infection, viral infection, fungal infection, or asthma."
         },
         {
           "id": "cold_bacteria",
@@ -754,7 +1292,30 @@
             "鼻竇"
           ],
           "treatmentNotes": "Check 上呼吸道各部位（上咽、中咽、下咽、喉、鼻、鼻竇）",
-          "notes": ""
+          "notes": "",
+          "categoryEn": "Bacterial infection",
+          "descriptionEn": "Common bacterial infections of the upper respiratory tract",
+          "pathogensEn": [
+            "Group A Streptococcus",
+            "Streptococcus pneumoniae",
+            "Haemophilus influenzae",
+            "Chlamydophila pneumoniae",
+            "Mycoplasma",
+            "Staphylococcus saprophyticus",
+            "Staphylococcus aureus",
+            "Moraxella catarrhalis",
+            "Corynebacterium diphtheriae",
+            "Klebsiella",
+            "Pseudomonas aeruginosa"
+          ],
+          "bodyPartsEn": [
+            "Pharynx",
+            "Larynx",
+            "Nose",
+            "Sinuses"
+          ],
+          "treatmentNotesEn": "Check each part of the upper respiratory tract (nasopharynx, oropharynx, hypopharynx, larynx, nose, sinuses)",
+          "notesEn": ""
         },
         {
           "id": "cold_virus",
@@ -776,7 +1337,26 @@
             "下呼吸道"
           ],
           "treatmentNotes": "確認感染部位與病毒類型",
-          "notes": "上呼吸道：咽、喉、鼻、鼻竇。下呼吸道：氣管、支氣管、細支氣管、肺、肺葉、肺泡。2026年主流：COVID XFG (Stratus)、流感A H3N2/H1N1、台灣首例本土H7N7禽傳人。"
+          "notes": "上呼吸道：咽、喉、鼻、鼻竇。下呼吸道：氣管、支氣管、細支氣管、肺、肺葉、肺泡。2026年主流：COVID XFG (Stratus)、流感A H3N2/H1N1、台灣首例本土H7N7禽傳人。",
+          "categoryEn": "Viral infection",
+          "descriptionEn": "Common viral infections of the respiratory tract",
+          "pathogensEn": [
+            "Rhinovirus",
+            "Adenovirus",
+            "Influenza A H3N2",
+            "Influenza A H1N1",
+            "Influenza B",
+            "Covid XFG (Stratus)",
+            "Novel Influenza A H7N7",
+            "Parainfluenza virus",
+            "Respiratory syncytial virus (RSV)"
+          ],
+          "bodyPartsEn": [
+            "Upper respiratory tract",
+            "Lower respiratory tract"
+          ],
+          "treatmentNotesEn": "Confirm the site of infection and the type of virus",
+          "notesEn": "Upper respiratory tract: pharynx, larynx, nose, sinuses. Lower respiratory tract: trachea, bronchi, bronchioles, lungs, lung lobes, alveoli. Dominant strains in 2026: COVID XFG (Stratus), Influenza A H3N2/H1N1, and Taiwan's first locally acquired avian-to-human H7N7 case."
         },
         {
           "id": "cold_fungal",
@@ -787,8 +1367,23 @@
             "呼吸系統"
           ],
           "treatmentNotes": "確認有沒有黴菌感染發炎",
-          "notes": ""
+          "notes": "",
+          "categoryEn": "Fungal infection",
+          "descriptionEn": "Fungal infection of the respiratory tract",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Respiratory system"
+          ],
+          "treatmentNotesEn": "Confirm whether there is fungal infection/inflammation",
+          "notesEn": ""
         }
+      ],
+      "nameEn": "Signs of a Cold",
+      "aliasesEn": [
+        "Common cold",
+        "Caught a chill",
+        "Coming down with a cold",
+        "Cold symptoms"
       ]
     },
     {
@@ -811,8 +1406,24 @@
             "腎上腺皮質"
           ],
           "treatmentNotes": "下視丘 + 腦下垂體 + CRH + ACTH + 腎上腺皮質",
-          "notes": ""
+          "notes": "",
+          "categoryEn": "Endocrine",
+          "descriptionEn": "HPA axis dysfunction",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Hypothalamus",
+            "Pituitary gland",
+            "Adrenal cortex"
+          ],
+          "treatmentNotesEn": "Hypothalamus + pituitary gland + CRH + ACTH + adrenal cortex",
+          "notesEn": ""
         }
+      ],
+      "nameEn": "Elevated Cortisol",
+      "aliasesEn": [
+        "High Cortisol",
+        "cortisol",
+        "Stress Hormone"
       ]
     },
     {
@@ -842,8 +1453,31 @@
             "中樞神經"
           ],
           "treatmentNotes": "松果體發炎 + 杏仁核發炎 + 腦內基底（尾狀核、殼核、蒼白球）+ 腦下垂體 + 腦髓液 + 中腦（大腦腳、四疊體、中腦導水管、紅核、腳間窩）+ 腦周遭肌肉筋膜 + 腦血管 + 神經 + 脊髓 + 中樞神經發炎 + 大腦附近的肌肉",
-          "notes": "也可能是 Covid 病毒影響腦部。確認腦的各個部位有沒有感染，確認有沒有黴菌感染、寄生蟲（豬帶絛蟲幼蟲）。大腦附近肌肉包括：咀嚼肌、顏面表情肌、頭長肌、斜方肌、豎脊肌群、眼外肌、頸長肌、枕骨下肌群、胸鎖乳突肌、頭夾肌和上斜方肌。"
+          "notes": "也可能是 Covid 病毒影響腦部。確認腦的各個部位有沒有感染，確認有沒有黴菌感染、寄生蟲（豬帶絛蟲幼蟲）。大腦附近肌肉包括：咀嚼肌、顏面表情肌、頭長肌、斜方肌、豎脊肌群、眼外肌、頸長肌、枕骨下肌群、胸鎖乳突肌、頭夾肌和上斜方肌。",
+          "categoryEn": "Brain Inflammation",
+          "descriptionEn": "Inflammation of the pineal gland, amygdala, and multiple brain structures",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Pineal gland",
+            "Amygdala",
+            "Basal ganglia",
+            "Pituitary gland",
+            "Cerebrospinal fluid",
+            "Midbrain",
+            "Cerebral blood vessels",
+            "Nerves",
+            "Spinal cord",
+            "Central nervous system"
+          ],
+          "treatmentNotesEn": "Pineal gland inflammation + amygdala inflammation + basal ganglia (caudate nucleus, putamen, globus pallidus) + pituitary gland + cerebrospinal fluid + midbrain (cerebral peduncle, tectum/corpora quadrigemina, cerebral aqueduct, red nucleus, interpeduncular fossa) + muscle fascia around the brain + cerebral blood vessels + nerves + spinal cord + central nervous system inflammation + muscles near the brain",
+          "notesEn": "May also be caused by the COVID virus affecting the brain. Check each region of the brain for infection, and check for fungal infection or parasites (larval Taenia solium / pork tapeworm). Muscles near the brain include: masticatory muscles, facial expression muscles, longus capitis, trapezius, erector spinae group, extraocular muscles, longus colli, suboccipital muscle group, sternocleidomastoid, splenius capitis, and upper trapezius."
         }
+      ],
+      "nameEn": "Song Stuck in Head",
+      "aliasesEn": [
+        "Brainwashing Song (Catchy Tune)",
+        "Melody Stuck in the Head",
+        "Earworm"
       ]
     },
     {
@@ -876,7 +1510,25 @@
             "皮膚"
           ],
           "treatmentNotes": "針對感染部位加上發炎4訊號",
-          "notes": "其他如破傷風梭菌、產氣莢膜梭菌。"
+          "notes": "其他如破傷風梭菌、產氣莢膜梭菌。",
+          "categoryEn": "Skin Microbiota",
+          "descriptionEn": "Bacterial or fungal infection of the skin surface",
+          "pathogensEn": [
+            "Staphylococcus epidermidis",
+            "Staphylococcus aureus",
+            "Staphylococcus warneri",
+            "Streptococcus pyogenes",
+            "Streptococcus mitis",
+            "Cutibacterium acnes (Propionibacterium acnes)",
+            "Corynebacterium spp.",
+            "Acinetobacter calcoaceticus",
+            "Pseudomonas aeruginosa"
+          ],
+          "bodyPartsEn": [
+            "Skin"
+          ],
+          "treatmentNotesEn": "Target the infected area plus the 4 inflammation signals",
+          "notesEn": "Others include Clostridium tetani and Clostridium perfringens."
         },
         {
           "id": "skin_autoimmune",
@@ -887,8 +1539,24 @@
             "皮膚"
           ],
           "treatmentNotes": "ID(+) + 介素20 + 雙氫青蒿素",
-          "notes": "如牛皮癬、紅斑性狼瘡等。"
+          "notes": "如牛皮癬、紅斑性狼瘡等。",
+          "categoryEn": "Autoimmune",
+          "descriptionEn": "Immune system attacks skin tissue",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Skin"
+          ],
+          "treatmentNotesEn": "ID(+) + Interleukin-20 + Dihydroartemisinin",
+          "notesEn": "Such as psoriasis, lupus erythematosus, etc."
         }
+      ],
+      "nameEn": "Skin Issues",
+      "aliasesEn": [
+        "Itchy Skin",
+        "Rash",
+        "Red Skin",
+        "Skin Inflammation",
+        "Skin Allergy"
       ]
     },
     {
@@ -910,8 +1578,23 @@
             "關節"
           ],
           "treatmentNotes": "ID + ID(+) + 介素20 + 雙氫青蒿素。可以用抗老化那套保養預防退化性關節炎。",
-          "notes": "關節炎是發炎，跟退化沒有直接關係，是免疫系統的問題。所謂的磨損絕大部分都是免疫系統攻擊導致發炎先，發炎的同時免疫系統會去攻擊跟破壞組織。"
+          "notes": "關節炎是發炎，跟退化沒有直接關係，是免疫系統的問題。所謂的磨損絕大部分都是免疫系統攻擊導致發炎先，發炎的同時免疫系統會去攻擊跟破壞組織。",
+          "categoryEn": "Autoimmune",
+          "descriptionEn": "Immune system attacks joint tissue, causing inflammation",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Joints"
+          ],
+          "treatmentNotesEn": "ID + ID(+) + Interleukin-20 + Dihydroartemisinin. The anti-aging care regimen can be used to help prevent degenerative arthritis.",
+          "notesEn": "Arthritis is inflammation, not directly related to degeneration — it is an immune system issue. So-called 'wear and tear' is, in most cases, caused by the immune system attacking and triggering inflammation first; during the inflammation, the immune system also attacks and damages the tissue."
         }
+      ],
+      "nameEn": "Arthritis",
+      "aliasesEn": [
+        "Joint Pain",
+        "Joint Inflammation",
+        "Joint Swelling",
+        "Degenerative Arthritis"
       ]
     },
     {
@@ -939,8 +1622,29 @@
             "陰唇繫帶"
           ],
           "treatmentNotes": "乳桿菌可以抑制致病微生物生長。針對感染部位治療。",
-          "notes": "乳桿菌可以抑制梭樣類桿菌、大腸桿菌、陰道加德諾菌、動彎桿菌、淋球菌、厭氧消化鏈球菌、金黃色葡萄球菌等。"
+          "notes": "乳桿菌可以抑制梭樣類桿菌、大腸桿菌、陰道加德諾菌、動彎桿菌、淋球菌、厭氧消化鏈球菌、金黃色葡萄球菌等。",
+          "categoryEn": "Infection",
+          "descriptionEn": "Vaginal flora imbalance or infection",
+          "pathogensEn": [
+            "Candida albicans",
+            "Gardnerella vaginalis",
+            "Trichomonas vaginalis"
+          ],
+          "bodyPartsEn": [
+            "Vagina",
+            "Transverse perineal muscle",
+            "Bulbospongiosus muscle",
+            "Labial frenulum"
+          ],
+          "treatmentNotesEn": "Lactobacillus can inhibit the growth of pathogenic microorganisms. Treat the infected area directly.",
+          "notesEn": "Lactobacillus can inhibit Bacteroides fragilis, Escherichia coli, Gardnerella vaginalis, Mobiluncus, Neisseria gonorrhoeae, anaerobic Peptostreptococcus, Staphylococcus aureus, and others."
         }
+      ],
+      "nameEn": "Vaginal Itching",
+      "aliasesEn": [
+        "Intimate Area Itching",
+        "Itching Down There",
+        "Genital Itching"
       ]
     },
     {
@@ -964,8 +1668,25 @@
             "乳腺"
           ],
           "treatmentNotes": "Check 金黃色葡萄球菌和表皮葡萄球菌感染",
-          "notes": ""
+          "notes": "",
+          "categoryEn": "Bacterial Infection",
+          "descriptionEn": "Bacterial infection of the mammary gland",
+          "pathogensEn": [
+            "Staphylococcus aureus",
+            "Staphylococcus epidermidis"
+          ],
+          "bodyPartsEn": [
+            "Mammary gland"
+          ],
+          "treatmentNotesEn": "Check for Staphylococcus aureus and Staphylococcus epidermidis infection",
+          "notesEn": ""
         }
+      ],
+      "nameEn": "Mastitis",
+      "aliasesEn": [
+        "Chest/Breast Pain",
+        "Breast Inflammation",
+        "Mammary Gland Inflammation"
       ]
     },
     {
@@ -985,8 +1706,21 @@
             "腸道"
           ],
           "treatmentNotes": "可能對鮮奶過敏，腸道菌針對乳糖",
-          "notes": ""
+          "notes": "",
+          "categoryEn": "Allergy",
+          "descriptionEn": "Allergy to fresh milk, or gut flora reaction to lactose",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Intestines"
+          ],
+          "treatmentNotesEn": "May be allergic to fresh milk; gut bacteria react to lactose",
+          "notesEn": ""
         }
+      ],
+      "nameEn": "Lactose Intolerance",
+      "aliasesEn": [
+        "Diarrhea After Drinking Milk",
+        "Lactose Intolerance Syndrome"
       ]
     },
     {
@@ -1008,8 +1742,23 @@
             "血液"
           ],
           "treatmentNotes": "血液內缺乏鉀、鈣、鎂可能是因為過敏。如果對某種維生素及礦物質過敏而無法透過食物或 supplement 攝取，會有過敏反應及情緒影響。",
-          "notes": "有許多症狀是因為某種物質的缺乏，但並非完全是因為沒有攝取足夠。"
+          "notes": "有許多症狀是因為某種物質的缺乏，但並非完全是因為沒有攝取足夠。",
+          "categoryEn": "Allergy",
+          "descriptionEn": "Allergy to a vitamin or mineral prevents normal intake",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Blood"
+          ],
+          "treatmentNotesEn": "A lack of potassium, calcium, or magnesium in the blood may be due to allergy. If someone is allergic to a particular vitamin or mineral and cannot take it in through food or supplements, this can cause allergic reactions and affect mood/emotions.",
+          "notesEn": "Many symptoms are caused by a deficiency of a particular substance, but this is not entirely due to insufficient intake."
         }
+      ],
+      "nameEn": "Nutrient Deficiency",
+      "aliasesEn": [
+        "Potassium Deficiency",
+        "Calcium Deficiency",
+        "Magnesium Deficiency",
+        "Vitamin Allergy"
       ]
     },
     {
@@ -1036,8 +1785,28 @@
             "支氣管"
           ],
           "treatmentNotes": "針對上呼吸道與氣管感染部位，加上發炎4訊號治療",
-          "notes": "2026年台灣疫情創6年新高。特徵為陣發性劇烈咳嗽伴隨吸氣性哮聲，咳嗽可持續數週至數月。嬰幼兒及未完成疫苗接種者風險最高。"
+          "notes": "2026年台灣疫情創6年新高。特徵為陣發性劇烈咳嗽伴隨吸氣性哮聲，咳嗽可持續數週至數月。嬰幼兒及未完成疫苗接種者風險最高。",
+          "categoryEn": "Bacterial Infection",
+          "descriptionEn": "Bordetella pertussis infects the respiratory tract, causing severe paroxysmal coughing",
+          "pathogensEn": [
+            "Bordetella pertussis"
+          ],
+          "bodyPartsEn": [
+            "Upper respiratory tract",
+            "Trachea",
+            "Bronchi"
+          ],
+          "treatmentNotesEn": "Target the infected upper respiratory tract and trachea, plus treat with the 4 inflammation signals",
+          "notesEn": "In 2026, Taiwan's outbreak reached a 6-year high. Characterized by severe paroxysmal coughing with an inspiratory whoop; coughing can last from weeks to months. Infants and those who have not completed vaccination are at highest risk."
         }
+      ],
+      "nameEn": "Pertussis (Whooping Cough)",
+      "aliasesEn": [
+        "Hundred-Day Cough",
+        "Severe Coughing",
+        "Paroxysmal Cough",
+        "whooping cough",
+        "Coughing Until Vomiting"
       ]
     },
     {
@@ -1065,8 +1834,29 @@
             "眼睛"
           ],
           "treatmentNotes": "支持性治療為主。針對發炎部位加上發炎4訊號。確認呼吸道、皮膚、淋巴結狀態。",
-          "notes": "2026年台灣多例境外移入（越南），引發2起本土群聚。傳染力極強，可經空氣傳播。典型症狀：發燒、咳嗽、流鼻水、結膜炎，之後出現全身紅疹。"
+          "notes": "2026年台灣多例境外移入（越南），引發2起本土群聚。傳染力極強，可經空氣傳播。典型症狀：發燒、咳嗽、流鼻水、結膜炎，之後出現全身紅疹。",
+          "categoryEn": "Viral Infection",
+          "descriptionEn": "Measles virus spreads via respiratory droplets, causing fever, red rash, and respiratory symptoms",
+          "pathogensEn": [
+            "Measles virus"
+          ],
+          "bodyPartsEn": [
+            "Whole body",
+            "Respiratory tract",
+            "Skin",
+            "Lymph nodes",
+            "Eyes"
+          ],
+          "treatmentNotesEn": "Mainly supportive care. Target the inflamed areas plus the 4 inflammation signals. Check the status of the respiratory tract, skin, and lymph nodes.",
+          "notesEn": "In 2026, Taiwan had multiple imported cases (from Vietnam), triggering 2 local clusters. Highly contagious and can spread via airborne transmission. Typical symptoms: fever, cough, runny nose, conjunctivitis, followed by a full-body red rash."
         }
+      ],
+      "nameEn": "Measles",
+      "aliasesEn": [
+        "Rash Outbreak",
+        "Red Rash with Fever",
+        "Full-Body Red Rash",
+        "Measles Virus"
       ]
     },
     {
@@ -1091,8 +1881,26 @@
             "呼吸道"
           ],
           "treatmentNotes": "針對皮膚病灶與淋巴結發炎治療，加上發炎4訊號",
-          "notes": "2026年非洲持續流行（Ib clade），台灣列入監測。症狀：發燒、頭痛、肌肉痛、淋巴結腫大，之後出現皮疹（斑疹→丘疹→水泡→膿疱→結痂）。主要透過密切接觸傳播。"
+          "notes": "2026年非洲持續流行（Ib clade），台灣列入監測。症狀：發燒、頭痛、肌肉痛、淋巴結腫大，之後出現皮疹（斑疹→丘疹→水泡→膿疱→結痂）。主要透過密切接觸傳播。",
+          "categoryEn": "Viral Infection",
+          "descriptionEn": "Monkeypox virus infection causing skin lesions and systemic symptoms",
+          "pathogensEn": [
+            "Monkeypox virus (Ib clade)"
+          ],
+          "bodyPartsEn": [
+            "Skin",
+            "Lymph nodes",
+            "Respiratory tract"
+          ],
+          "treatmentNotesEn": "Treat skin lesions and lymph node inflammation, plus the 4 inflammation signals",
+          "notesEn": "The Ib clade continued to circulate in Africa in 2026, and Taiwan placed it under surveillance. Symptoms: fever, headache, muscle pain, swollen lymph nodes, followed by a rash (macule → papule → vesicle → pustule → crust). Mainly transmitted through close contact."
         }
+      ],
+      "nameEn": "Mpox",
+      "aliasesEn": [
+        "Mpox",
+        "Rash with Blisters",
+        "Monkeypox Virus"
       ]
     },
     {
@@ -1117,8 +1925,26 @@
             "神經系統"
           ],
           "treatmentNotes": "針對腦部與呼吸系統感染部位治療。確認腦部各部位及神經系統狀態。",
-          "notes": "2026年4月台灣列為第五類法定傳染病。自然宿主為果蝠，可經豬隻等中間宿主傳人。致死率40-70%。症狀：發燒、頭痛、嗜睡、意識混亂、呼吸困難。印度及孟加拉近年持續爆發。"
+          "notes": "2026年4月台灣列為第五類法定傳染病。自然宿主為果蝠，可經豬隻等中間宿主傳人。致死率40-70%。症狀：發燒、頭痛、嗜睡、意識混亂、呼吸困難。印度及孟加拉近年持續爆發。",
+          "categoryEn": "Viral Infection",
+          "descriptionEn": "Nipah virus infection can cause encephalitis and severe respiratory illness",
+          "pathogensEn": [
+            "Nipah virus"
+          ],
+          "bodyPartsEn": [
+            "Brain",
+            "Respiratory system",
+            "Nervous system"
+          ],
+          "treatmentNotesEn": "Treat the infected areas of the brain and respiratory system. Check the status of each brain region and the nervous system.",
+          "notesEn": "In April 2026, Taiwan classified it as a Category 5 notifiable communicable disease. The natural reservoir is fruit bats, and it can be transmitted to humans via intermediate hosts such as pigs. Fatality rate: 40-70%. Symptoms: fever, headache, drowsiness, confusion, difficulty breathing. Outbreaks have continued in India and Bangladesh in recent years."
         }
+      ],
+      "nameEn": "Nipah Virus Infection",
+      "aliasesEn": [
+        "Nipah Virus",
+        "Nipah",
+        "Nipah Virus"
       ]
     },
     {
@@ -1145,8 +1971,28 @@
             "上呼吸道"
           ],
           "treatmentNotes": "針對肺部與支氣管感染部位治療，加上發炎4訊號",
-          "notes": "2026年春季仍在流行。又稱「走路的肺炎」，患者常可正常活動但久咳不癒。特徵：持續性乾咳（可達3-4週）、低燒、頭痛、喉嚨痛。好發於學齡兒童及青少年。"
+          "notes": "2026年春季仍在流行。又稱「走路的肺炎」，患者常可正常活動但久咳不癒。特徵：持續性乾咳（可達3-4週）、低燒、頭痛、喉嚨痛。好發於學齡兒童及青少年。",
+          "categoryEn": "Bacterial Infection",
+          "descriptionEn": "Mycoplasma pneumoniae infects the lungs, causing a persistent dry cough",
+          "pathogensEn": [
+            "Mycoplasma pneumoniae"
+          ],
+          "bodyPartsEn": [
+            "Lungs",
+            "Bronchi",
+            "Upper respiratory tract"
+          ],
+          "treatmentNotesEn": "Treat the infected areas of the lungs and bronchi, plus the 4 inflammation signals",
+          "notesEn": "Still circulating in spring 2026. Also known as 'walking pneumonia,' as patients can often remain active despite a persistent cough. Characteristics: persistent dry cough (lasting up to 3-4 weeks), low-grade fever, headache, sore throat. Most common in school-age children and adolescents."
         }
+      ],
+      "nameEn": "Mycoplasma Pneumonia",
+      "aliasesEn": [
+        "Mycoplasma",
+        "Walking Pneumonia",
+        "Persistent Cough",
+        "Mycoplasma Infection",
+        "Atypical Pneumonia"
       ]
     },
     {
@@ -1174,8 +2020,29 @@
             "淋巴結"
           ],
           "treatmentNotes": "支持性治療為主。監測血小板與出血傾向。針對血管與全身發炎治療。",
-          "notes": "2026年境外移入風險升高。症狀：突發高燒、劇烈頭痛、後眼窩痛、肌肉關節痛、皮疹。嚴重者可能出血或休克（登革出血熱）。預防重點：防蚊。"
+          "notes": "2026年境外移入風險升高。症狀：突發高燒、劇烈頭痛、後眼窩痛、肌肉關節痛、皮疹。嚴重者可能出血或休克（登革出血熱）。預防重點：防蚊。",
+          "categoryEn": "Viral Infection",
+          "descriptionEn": "Dengue virus is transmitted through bites from Aedes aegypti or Aedes albopictus mosquitoes",
+          "pathogensEn": [
+            "Dengue virus (serotypes 1-4)"
+          ],
+          "bodyPartsEn": [
+            "Blood vessels",
+            "Platelets",
+            "Whole body",
+            "Liver",
+            "Lymph nodes"
+          ],
+          "treatmentNotesEn": "Mainly supportive care. Monitor platelets and bleeding tendency. Treat inflammation in the blood vessels and throughout the body.",
+          "notesEn": "Risk of imported cases rose in 2026. Symptoms: sudden high fever, severe headache, pain behind the eyes, muscle and joint pain, rash. Severe cases may develop bleeding or shock (dengue hemorrhagic fever). Key prevention: mosquito control."
         }
+      ],
+      "nameEn": "Dengue Fever",
+      "aliasesEn": [
+        "Bone-Break Fever",
+        "Breakbone Fever",
+        "Mosquito Bite",
+        "Dengue Virus"
       ]
     },
     {
@@ -1212,7 +2079,27 @@
             "上呼吸道"
           ],
           "treatmentNotes": "確認感染部位，加上發炎4訊號",
-          "notes": "最常見的喉嚨痛原因。通常伴隨感冒症狀如流鼻水、咳嗽。"
+          "notes": "最常見的喉嚨痛原因。通常伴隨感冒症狀如流鼻水、咳嗽。",
+          "categoryEn": "Viral Infection",
+          "descriptionEn": "Viral infection of the throat mucosa causing inflammatory pain",
+          "pathogensEn": [
+            "Rhinovirus",
+            "Adenovirus",
+            "Influenza A",
+            "Influenza B",
+            "COVID-19",
+            "Epstein-Barr virus (EBV)",
+            "Coxsackievirus",
+            "Parainfluenza virus"
+          ],
+          "bodyPartsEn": [
+            "Throat (pharynx)",
+            "Tonsils",
+            "Uvula",
+            "Upper respiratory tract"
+          ],
+          "treatmentNotesEn": "Check the infected area, plus the 4 inflammation signals",
+          "notesEn": "The most common cause of sore throat. Usually accompanied by cold symptoms such as runny nose and cough."
         },
         {
           "id": "sore_throat_bacteria",
@@ -1231,7 +2118,23 @@
             "頸部淋巴結"
           ],
           "treatmentNotes": "Check 扁桃腺、頸部淋巴結、咽喉黏膜，加上發炎4訊號",
-          "notes": "A型鏈球菌咽喉炎若不治療可能引發風濕熱。高燒、扁桃腺化膿、頸部淋巴結腫大為典型表現。"
+          "notes": "A型鏈球菌咽喉炎若不治療可能引發風濕熱。高燒、扁桃腺化膿、頸部淋巴結腫大為典型表現。",
+          "categoryEn": "Bacterial Infection",
+          "descriptionEn": "Bacterial infection of the throat, commonly Group A Streptococcus",
+          "pathogensEn": [
+            "Group A Streptococcus",
+            "Streptococcus pneumoniae",
+            "Staphylococcus aureus",
+            "Haemophilus influenzae",
+            "Corynebacterium diphtheriae"
+          ],
+          "bodyPartsEn": [
+            "Throat",
+            "Tonsils",
+            "Neck lymph nodes"
+          ],
+          "treatmentNotesEn": "Check the tonsils, neck lymph nodes, and throat mucosa, plus the 4 inflammation signals",
+          "notesEn": "If untreated, Group A streptococcal pharyngitis can lead to rheumatic fever. High fever, purulent tonsils, and swollen neck lymph nodes are typical presentations."
         },
         {
           "id": "sore_throat_reflux",
@@ -1244,7 +2147,17 @@
             "賁門"
           ],
           "treatmentNotes": "Check 食道與賁門，治療胃酸逆流根本原因",
-          "notes": "慢性喉嚨痛且無明顯感染跡象時，考慮胃食道逆流（咽喉逆流）。"
+          "notes": "慢性喉嚨痛且無明顯感染跡象時，考慮胃食道逆流（咽喉逆流）。",
+          "categoryEn": "Acid Reflux",
+          "descriptionEn": "Stomach acid reflux irritates the throat mucosa",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Throat",
+            "Esophagus",
+            "Cardia (gastroesophageal junction)"
+          ],
+          "treatmentNotesEn": "Check the esophagus and cardia; treat the root cause of the acid reflux",
+          "notesEn": "When chronic sore throat occurs with no obvious signs of infection, consider gastroesophageal reflux (laryngopharyngeal reflux)."
         },
         {
           "id": "sore_throat_allergy",
@@ -1261,8 +2174,32 @@
             "鼻腔"
           ],
           "treatmentNotes": "腎上腺 + 過敏原 + 部位 + 發炎訊號",
-          "notes": "鼻涕倒流持續刺激咽喉後壁造成慢性喉嚨痛。"
+          "notes": "鼻涕倒流持續刺激咽喉後壁造成慢性喉嚨痛。",
+          "categoryEn": "Allergy",
+          "descriptionEn": "Allergy causes postnasal drip that irritates the throat",
+          "pathogensEn": [
+            "Dust",
+            "Dust mites",
+            "Pollen",
+            "Dry air"
+          ],
+          "bodyPartsEn": [
+            "Throat",
+            "Nasal cavity"
+          ],
+          "treatmentNotesEn": "Adrenal gland + allergen + affected area + inflammation signals",
+          "notesEn": "Persistent postnasal drip irritates the posterior pharyngeal wall, causing chronic sore throat."
         }
+      ],
+      "nameEn": "Sore Throat",
+      "aliasesEn": [
+        "Sore Throat",
+        "Throat Pain",
+        "Pain When Swallowing",
+        "Pain When Swallowing Saliva",
+        "Throat Inflammation",
+        "Pharyngeal Pain",
+        "Swollen Throat"
       ]
     },
     {
@@ -1292,7 +2229,22 @@
             "頸部淋巴結"
           ],
           "treatmentNotes": "針對扁桃腺感染部位，加上發炎4訊號。Check 頸部淋巴結。",
-          "notes": "化膿性扁桃腺炎常伴高燒、吞嚥困難、口臭。反覆發作需評估是否手術。"
+          "notes": "化膿性扁桃腺炎常伴高燒、吞嚥困難、口臭。反覆發作需評估是否手術。",
+          "categoryEn": "Bacterial Infection",
+          "descriptionEn": "Bacterial infection of the tonsils causing purulent inflammation",
+          "pathogensEn": [
+            "Group A Streptococcus",
+            "Staphylococcus aureus",
+            "Haemophilus influenzae",
+            "Streptococcus pneumoniae"
+          ],
+          "bodyPartsEn": [
+            "Tonsils",
+            "Throat",
+            "Neck lymph nodes"
+          ],
+          "treatmentNotesEn": "Target the infected tonsils, plus the 4 inflammation signals. Check the neck lymph nodes.",
+          "notesEn": "Purulent tonsillitis is often accompanied by high fever, difficulty swallowing, and bad breath. Recurrent episodes require evaluation for surgery."
         },
         {
           "id": "tonsillitis_virus",
@@ -1310,8 +2262,31 @@
             "咽喉"
           ],
           "treatmentNotes": "確認病毒類型，支持性治療加發炎4訊號",
-          "notes": "EB病毒感染可引發傳染性單核球症，扁桃腺極度腫大。"
+          "notes": "EB病毒感染可引發傳染性單核球症，扁桃腺極度腫大。",
+          "categoryEn": "Viral Infection",
+          "descriptionEn": "Viral infection of the tonsils",
+          "pathogensEn": [
+            "Epstein-Barr virus (EBV)",
+            "Adenovirus",
+            "Influenza A",
+            "Coxsackievirus",
+            "Enterovirus"
+          ],
+          "bodyPartsEn": [
+            "Tonsils",
+            "Throat"
+          ],
+          "treatmentNotesEn": "Identify the virus type; supportive care plus the 4 inflammation signals",
+          "notesEn": "EBV infection can cause infectious mononucleosis, with extreme tonsil swelling."
         }
+      ],
+      "nameEn": "Tonsillitis",
+      "aliasesEn": [
+        "Swollen Tonsils",
+        "Pus on Tonsils",
+        "Tonsil Pain",
+        "Tonsil Inflammation",
+        "tonsil"
       ]
     },
     {
@@ -1336,7 +2311,16 @@
             "喉"
           ],
           "treatmentNotes": "聲帶發炎4訊號治療，休息聲帶",
-          "notes": "常見於教師、歌手、業務等需大量說話的職業。"
+          "notes": "常見於教師、歌手、業務等需大量說話的職業。",
+          "categoryEn": "Overuse",
+          "descriptionEn": "Overuse of the vocal cords causes inflammation or nodules",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Vocal cords",
+            "Larynx"
+          ],
+          "treatmentNotesEn": "Treat vocal cord inflammation with the 4 signals, rest the vocal cords",
+          "notesEn": "Common among teachers, singers, salespeople, and other professions requiring extensive talking."
         },
         {
           "id": "hoarseness_infection",
@@ -1354,7 +2338,22 @@
             "氣管"
           ],
           "treatmentNotes": "Check 喉部與聲帶感染，加上發炎4訊號",
-          "notes": "感冒後常見的聲音沙啞，通常1-2週可恢復。"
+          "notes": "感冒後常見的聲音沙啞，通常1-2週可恢復。",
+          "categoryEn": "Infection",
+          "descriptionEn": "Viral or bacterial infection of the larynx",
+          "pathogensEn": [
+            "Rhinovirus",
+            "Influenza A",
+            "Parainfluenza virus",
+            "Group A Streptococcus"
+          ],
+          "bodyPartsEn": [
+            "Larynx",
+            "Vocal cords",
+            "Trachea"
+          ],
+          "treatmentNotesEn": "Check the larynx and vocal cords for infection, plus the 4 inflammation signals",
+          "notesEn": "Hoarseness commonly follows a cold and usually resolves within 1-2 weeks."
         },
         {
           "id": "hoarseness_reflux",
@@ -1367,8 +2366,27 @@
             "食道"
           ],
           "treatmentNotes": "治療胃食道逆流，保護聲帶黏膜",
-          "notes": "長期聲音沙啞但無感冒，需考慮咽喉逆流。"
+          "notes": "長期聲音沙啞但無感冒，需考慮咽喉逆流。",
+          "categoryEn": "Acid Reflux",
+          "descriptionEn": "Stomach acid reflux irritates the vocal cords",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Vocal cords",
+            "Larynx",
+            "Esophagus"
+          ],
+          "treatmentNotesEn": "Treat gastroesophageal reflux, protect the vocal cord mucosa",
+          "notesEn": "Long-term hoarseness without a cold requires consideration of laryngopharyngeal reflux."
         }
+      ],
+      "nameEn": "Hoarseness",
+      "aliasesEn": [
+        "Hoarse Voice",
+        "Voice Loss",
+        "Vocal Cord Inflammation",
+        "No Voice When Speaking",
+        "Burnt Voice",
+        "Changed Voice"
       ]
     },
     {
@@ -1400,7 +2418,23 @@
             "鼻黏膜"
           ],
           "treatmentNotes": "確認感染部位，加上發炎4訊號",
-          "notes": "初期為清澈鼻涕，感染加重後可能轉為黃綠色。"
+          "notes": "初期為清澈鼻涕，感染加重後可能轉為黃綠色。",
+          "categoryEn": "Viral Infection",
+          "descriptionEn": "Viral infection of the nasal mucosa",
+          "pathogensEn": [
+            "Rhinovirus",
+            "Adenovirus",
+            "Influenza A",
+            "Influenza B",
+            "Parainfluenza virus",
+            "RSV"
+          ],
+          "bodyPartsEn": [
+            "Nasal cavity",
+            "Nasal mucosa"
+          ],
+          "treatmentNotesEn": "Check the infected area, plus the 4 inflammation signals",
+          "notesEn": "Initially clear nasal discharge; may turn yellow-green as the infection worsens."
         },
         {
           "id": "runny_nose_allergy",
@@ -1419,7 +2453,23 @@
             "腺樣體"
           ],
           "treatmentNotes": "腎上腺 + 過敏原 + 鼻腔 + 發炎訊號",
-          "notes": "過敏性鼻炎的鼻涕通常為清澈水狀，伴隨打噴嚏、鼻癢。固定時間發作加腎上腺。"
+          "notes": "過敏性鼻炎的鼻涕通常為清澈水狀，伴隨打噴嚏、鼻癢。固定時間發作加腎上腺。",
+          "categoryEn": "Allergy",
+          "descriptionEn": "Allergens irritate the nasal mucosa, triggering excessive secretion",
+          "pathogensEn": [
+            "Dust",
+            "Dust mites",
+            "Pollen",
+            "Cold air",
+            "Cat/Dog Hair"
+          ],
+          "bodyPartsEn": [
+            "Nasal cavity",
+            "Nasal mucosa",
+            "Adenoid"
+          ],
+          "treatmentNotesEn": "Adrenal gland + allergen + nasal cavity + inflammation signals",
+          "notesEn": "Allergic rhinitis discharge is usually clear and watery, accompanied by sneezing and nasal itching. If episodes occur at fixed times, add adrenal gland support."
         },
         {
           "id": "runny_nose_sinusitis",
@@ -1435,8 +2485,30 @@
             "鼻腔"
           ],
           "treatmentNotes": "抓鼻竇各位置治療，加上發炎4訊號",
-          "notes": "黃綠色膿鼻涕、臉部脹痛為鼻竇炎特徵。"
+          "notes": "黃綠色膿鼻涕、臉部脹痛為鼻竇炎特徵。",
+          "categoryEn": "Sinusitis",
+          "descriptionEn": "Sinus infection causing yellow-green discharge",
+          "pathogensEn": [
+            "Streptococcus pneumoniae",
+            "Haemophilus influenzae",
+            "Staphylococcus aureus"
+          ],
+          "bodyPartsEn": [
+            "Sinuses",
+            "Nasal cavity"
+          ],
+          "treatmentNotesEn": "Target each sinus location for treatment, plus the 4 inflammation signals",
+          "notesEn": "Yellow-green purulent nasal discharge and facial pressure/pain are characteristic of sinusitis."
         }
+      ],
+      "nameEn": "Runny Nose",
+      "aliasesEn": [
+        "Nasal Discharge",
+        "Runny Nose",
+        "Nasal Mucus",
+        "Constantly Runny Nose",
+        "Clear Nasal Discharge",
+        "Yellow Nasal Discharge"
       ]
     },
     {
@@ -1466,7 +2538,23 @@
             "鼻黏膜"
           ],
           "treatmentNotes": "腎上腺 + 過敏原 + 鼻腔 + Piezo1 + 發炎訊號",
-          "notes": "晨起連續打噴嚏常為過敏性鼻炎。"
+          "notes": "晨起連續打噴嚏常為過敏性鼻炎。",
+          "categoryEn": "Allergy",
+          "descriptionEn": "Allergens irritate the nasal cavity, triggering a sneeze reflex",
+          "pathogensEn": [
+            "Dust",
+            "Dust mites",
+            "Pollen",
+            "Cold air",
+            "Smoke",
+            "Perfume"
+          ],
+          "bodyPartsEn": [
+            "Nasal cavity",
+            "Nasal mucosa"
+          ],
+          "treatmentNotesEn": "Adrenal + allergen + nasal cavity + Piezo1 + inflammation signals",
+          "notesEn": "Repeated sneezing upon waking is often allergic rhinitis."
         },
         {
           "id": "sneezing_virus",
@@ -1482,8 +2570,28 @@
             "上呼吸道"
           ],
           "treatmentNotes": "確認感染源，加上發炎4訊號",
-          "notes": "感冒初期常見症狀之一。"
+          "notes": "感冒初期常見症狀之一。",
+          "categoryEn": "Viral infection",
+          "descriptionEn": "Early-stage symptom of viral infection of the nasal cavity",
+          "pathogensEn": [
+            "Rhinovirus",
+            "Adenovirus",
+            "Influenza A"
+          ],
+          "bodyPartsEn": [
+            "Nasal cavity",
+            "Upper respiratory tract"
+          ],
+          "treatmentNotesEn": "Identify the infectious source, plus the 4 inflammation signals",
+          "notesEn": "One of the common early symptoms of a common cold."
         }
+      ],
+      "nameEn": "Sneezing",
+      "aliasesEn": [
+        "Sneeze",
+        "Sneezing repeatedly",
+        "Sneezing fits",
+        "Achoo"
       ]
     },
     {
@@ -1511,7 +2619,21 @@
             "鼻腔"
           ],
           "treatmentNotes": "治療鼻竇感染，加上發炎4訊號",
-          "notes": "常引發慢性咳嗽、喉嚨痛、口臭。"
+          "notes": "常引發慢性咳嗽、喉嚨痛、口臭。",
+          "categoryEn": "Sinusitis",
+          "descriptionEn": "Sinus secretions drain backward into the throat",
+          "pathogensEn": [
+            "Streptococcus pneumoniae",
+            "Haemophilus influenzae",
+            "Staphylococcus aureus"
+          ],
+          "bodyPartsEn": [
+            "Sinuses",
+            "Posterior pharyngeal wall",
+            "Nasal cavity"
+          ],
+          "treatmentNotesEn": "Treat the sinus infection, plus the 4 inflammation signals",
+          "notesEn": "Often leads to chronic cough, sore throat, and bad breath."
         },
         {
           "id": "pnd_allergy",
@@ -1527,8 +2649,28 @@
             "咽喉"
           ],
           "treatmentNotes": "腎上腺 + 過敏原 + 鼻腔 + 咽喉",
-          "notes": ""
+          "notes": "",
+          "categoryEn": "Allergy",
+          "descriptionEn": "Increased secretions from allergic rhinitis drain backward",
+          "pathogensEn": [
+            "Dust",
+            "Dust mites",
+            "Pollen"
+          ],
+          "bodyPartsEn": [
+            "Nasal cavity",
+            "Throat"
+          ],
+          "treatmentNotesEn": "Adrenal + allergen + nasal cavity + throat",
+          "notesEn": ""
         }
+      ],
+      "nameEn": "Post-nasal drip",
+      "aliasesEn": [
+        "Nasal drainage backward",
+        "Phlegm in throat",
+        "Throat clearing",
+        "Constant throat clearing"
       ]
     },
     {
@@ -1558,7 +2700,22 @@
             "鼓膜"
           ],
           "treatmentNotes": "針對中耳感染部位加上發炎4訊號",
-          "notes": "兒童因耳咽管較短較平，特別容易發生。感冒後耳朵痛需考慮中耳炎。"
+          "notes": "兒童因耳咽管較短較平，特別容易發生。感冒後耳朵痛需考慮中耳炎。",
+          "categoryEn": "Otitis media",
+          "descriptionEn": "Infection and inflammation of the middle ear cavity, often secondary to an upper respiratory infection",
+          "pathogensEn": [
+            "Streptococcus pneumoniae",
+            "Haemophilus influenzae",
+            "Staphylococcus aureus",
+            "Group A Streptococcus"
+          ],
+          "bodyPartsEn": [
+            "Middle ear",
+            "Eustachian tube",
+            "Eardrum"
+          ],
+          "treatmentNotesEn": "Apply the 4 inflammation signals targeted at the middle ear infection site",
+          "notesEn": "Children are especially prone to this because their Eustachian tubes are shorter and more horizontal. Ear pain after a cold should raise suspicion of otitis media."
         },
         {
           "id": "ear_otitis_externa",
@@ -1574,8 +2731,29 @@
             "耳廓"
           ],
           "treatmentNotes": "Check 外耳道感染源，加上發炎4訊號",
-          "notes": "常見於游泳後或掏耳朵損傷。又稱游泳耳。"
+          "notes": "常見於游泳後或掏耳朵損傷。又稱游泳耳。",
+          "categoryEn": "Otitis externa",
+          "descriptionEn": "Infection and inflammation of the skin of the ear canal",
+          "pathogensEn": [
+            "Pseudomonas aeruginosa",
+            "Staphylococcus aureus",
+            "Fungus"
+          ],
+          "bodyPartsEn": [
+            "Ear canal",
+            "Auricle"
+          ],
+          "treatmentNotesEn": "Check the ear canal infection source, plus the 4 inflammation signals",
+          "notesEn": "Commonly occurs after swimming or from ear-cleaning injury. Also known as swimmer's ear."
         }
+      ],
+      "nameEn": "Ear pain",
+      "aliasesEn": [
+        "Earache",
+        "Ear inflammation",
+        "Otitis media",
+        "Otitis externa",
+        "Swollen ear"
       ]
     },
     {
@@ -1599,7 +2777,17 @@
             "聽神經"
           ],
           "treatmentNotes": "內耳 + 耳蝸 + 聽神經，加上發炎4訊號",
-          "notes": "噪音暴露、老化、藥物（如部分抗生素）都可能造成。"
+          "notes": "噪音暴露、老化、藥物（如部分抗生素）都可能造成。",
+          "categoryEn": "Inner ear problem",
+          "descriptionEn": "Damage or inflammation of inner ear hair cells",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Inner ear",
+            "Cochlea",
+            "Auditory nerve"
+          ],
+          "treatmentNotesEn": "Inner ear + cochlea + auditory nerve, plus the 4 inflammation signals",
+          "notesEn": "Noise exposure, aging, and medications (such as certain antibiotics) can all cause this."
         },
         {
           "id": "tinnitus_vascular",
@@ -1611,8 +2799,24 @@
             "頸動脈"
           ],
           "treatmentNotes": "Check 耳周血管，加上發炎4訊號",
-          "notes": "與心跳同步的耳鳴需排除血管問題。"
+          "notes": "與心跳同步的耳鳴需排除血管問題。",
+          "categoryEn": "Vascular",
+          "descriptionEn": "Abnormalities in the blood vessels around the ear produce pulsatile tinnitus",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Ear blood vessels",
+            "Carotid artery"
+          ],
+          "treatmentNotesEn": "Check the blood vessels around the ear, plus the 4 inflammation signals",
+          "notesEn": "Tinnitus that pulses in sync with the heartbeat requires ruling out a vascular problem."
         }
+      ],
+      "nameEn": "Tinnitus",
+      "aliasesEn": [
+        "Ringing in the ears",
+        "Buzzing ears",
+        "Noise in the ear",
+        "Humming ears"
       ]
     },
     {
@@ -1640,7 +2844,20 @@
             "眼睛"
           ],
           "treatmentNotes": "確認感染源，加上發炎4訊號",
-          "notes": "腺病毒為最常見原因。高度傳染性，常雙眼依序發生。"
+          "notes": "腺病毒為最常見原因。高度傳染性，常雙眼依序發生。",
+          "categoryEn": "Viral infection",
+          "descriptionEn": "Viral conjunctivitis, highly contagious",
+          "pathogensEn": [
+            "Adenovirus",
+            "Enterovirus 70",
+            "Coxsackievirus"
+          ],
+          "bodyPartsEn": [
+            "Conjunctiva",
+            "Eye"
+          ],
+          "treatmentNotesEn": "Identify the infectious source, plus the 4 inflammation signals",
+          "notesEn": "Adenovirus is the most common cause. Highly contagious, often affecting both eyes in sequence."
         },
         {
           "id": "red_eye_bacteria",
@@ -1656,7 +2873,20 @@
             "眼睛"
           ],
           "treatmentNotes": "針對結膜感染加上發炎4訊號",
-          "notes": "黃綠色眼屎為細菌性結膜炎特徵。"
+          "notes": "黃綠色眼屎為細菌性結膜炎特徵。",
+          "categoryEn": "Bacterial infection",
+          "descriptionEn": "Bacterial conjunctivitis with purulent discharge",
+          "pathogensEn": [
+            "Staphylococcus aureus",
+            "Streptococcus pneumoniae",
+            "Haemophilus influenzae"
+          ],
+          "bodyPartsEn": [
+            "Conjunctiva",
+            "Eye"
+          ],
+          "treatmentNotesEn": "Apply the 4 inflammation signals targeted at the conjunctival infection",
+          "notesEn": "Yellow-green eye discharge is characteristic of bacterial conjunctivitis."
         },
         {
           "id": "red_eye_allergy",
@@ -1673,8 +2903,30 @@
             "眼睛"
           ],
           "treatmentNotes": "腎上腺 + 過敏原 + 眼睛 + 發炎訊號",
-          "notes": "伴隨眼睛癢、流淚，常與過敏性鼻炎同時出現。"
+          "notes": "伴隨眼睛癢、流淚，常與過敏性鼻炎同時出現。",
+          "categoryEn": "Allergy",
+          "descriptionEn": "Allergic conjunctivitis",
+          "pathogensEn": [
+            "Pollen",
+            "Dust mites",
+            "Dust",
+            "Cat and dog fur"
+          ],
+          "bodyPartsEn": [
+            "Conjunctiva",
+            "Eye"
+          ],
+          "treatmentNotesEn": "Adrenal + allergen + eye + inflammation signals",
+          "notesEn": "Accompanied by itchy, watery eyes; often occurs together with allergic rhinitis."
         }
+      ],
+      "nameEn": "Red eye",
+      "aliasesEn": [
+        "Pink eye",
+        "Conjunctivitis",
+        "Eye congestion",
+        "Pink eye disease",
+        "Eye inflammation"
       ]
     },
     {
@@ -1703,7 +2955,22 @@
             "眼睛"
           ],
           "treatmentNotes": "腎上腺 + 過敏原 + 眼睛 + 發炎訊號",
-          "notes": "過敏性結膜炎最主要症狀就是癢。"
+          "notes": "過敏性結膜炎最主要症狀就是癢。",
+          "categoryEn": "Allergy",
+          "descriptionEn": "Allergens irritate the conjunctiva, triggering itchiness",
+          "pathogensEn": [
+            "Pollen",
+            "Dust mites",
+            "Dust",
+            "Cat and dog fur",
+            "Cosmetics"
+          ],
+          "bodyPartsEn": [
+            "Conjunctiva",
+            "Eye"
+          ],
+          "treatmentNotesEn": "Adrenal + allergen + eye + inflammation signals",
+          "notesEn": "Itching is the predominant symptom of allergic conjunctivitis."
         },
         {
           "id": "eye_itch_dry",
@@ -1716,8 +2983,25 @@
             "角膜"
           ],
           "treatmentNotes": "Check 淚腺功能，加上發炎4訊號",
-          "notes": "長時間看螢幕、空調環境容易乾眼。"
+          "notes": "長時間看螢幕、空調環境容易乾眼。",
+          "categoryEn": "Dry eye",
+          "descriptionEn": "Insufficient tear production or excessively rapid tear evaporation",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Lacrimal gland",
+            "Eye",
+            "Cornea"
+          ],
+          "treatmentNotesEn": "Check lacrimal gland function, plus the 4 inflammation signals",
+          "notesEn": "Prolonged screen time and air-conditioned environments make dry eye more likely."
         }
+      ],
+      "nameEn": "Itchy eyes",
+      "aliasesEn": [
+        "Eye itchiness",
+        "Itchy, irritated eyes",
+        "Eye discomfort",
+        "Rubbing eyes"
       ]
     },
     {
@@ -1743,7 +3027,17 @@
             "半規管"
           ],
           "treatmentNotes": "Check 內耳前庭系統，加上發炎4訊號",
-          "notes": "良性陣發性姿勢性眩暈（BPPV）為最常見原因，耳石脫落引起。"
+          "notes": "良性陣發性姿勢性眩暈（BPPV）為最常見原因，耳石脫落引起。",
+          "categoryEn": "Inner ear vestibular system",
+          "descriptionEn": "Abnormality of the inner ear vestibular system",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Inner ear",
+            "Vestibule",
+            "Semicircular canals"
+          ],
+          "treatmentNotesEn": "Check the inner ear vestibular system, plus the 4 inflammation signals",
+          "notesEn": "Benign paroxysmal positional vertigo (BPPV) is the most common cause, caused by dislodged otoliths."
         },
         {
           "id": "dizziness_bp",
@@ -1756,7 +3050,17 @@
             "血管"
           ],
           "treatmentNotes": "Check 血壓、心臟功能、腦部血流",
-          "notes": "姿勢性低血壓（起身時頭暈）很常見。"
+          "notes": "姿勢性低血壓（起身時頭暈）很常見。",
+          "categoryEn": "Blood pressure",
+          "descriptionEn": "Abnormal blood pressure leading to inadequate blood supply to the brain",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Cerebral blood vessels",
+            "Heart",
+            "Blood vessels"
+          ],
+          "treatmentNotesEn": "Check blood pressure, cardiac function, and cerebral blood flow",
+          "notesEn": "Postural (orthostatic) hypotension — dizziness upon standing — is very common."
         },
         {
           "id": "dizziness_anemia",
@@ -1768,8 +3072,26 @@
             "腦"
           ],
           "treatmentNotes": "Check 鐵質、維生素B12、葉酸狀態",
-          "notes": "女性月經量大、飲食缺鐵者常見。"
+          "notes": "女性月經量大、飲食缺鐵者常見。",
+          "categoryEn": "Anemia",
+          "descriptionEn": "Insufficient hemoglobin leading to cerebral hypoxia",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Blood",
+            "Brain"
+          ],
+          "treatmentNotesEn": "Check iron, vitamin B12, and folate status",
+          "notesEn": "Common in women with heavy menstrual flow or those with an iron-deficient diet."
         }
+      ],
+      "nameEn": "Dizziness",
+      "aliasesEn": [
+        "Dizzy",
+        "Vertigo-like dizziness",
+        "Room spinning",
+        "Unsteady on feet",
+        "Lightheadedness",
+        "Dizzy and faint"
       ]
     },
     {
@@ -1793,7 +3115,17 @@
             "耳石"
           ],
           "treatmentNotes": "Check 半規管、耳石位置",
-          "notes": "頭部姿勢改變時發作，每次持續數秒至一分鐘。可用耳石復位術治療。"
+          "notes": "頭部姿勢改變時發作，每次持續數秒至一分鐘。可用耳石復位術治療。",
+          "categoryEn": "Dislodged otoliths",
+          "descriptionEn": "Benign paroxysmal positional vertigo, caused by dislodged otoliths",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Inner ear",
+            "Semicircular canals",
+            "Otoliths"
+          ],
+          "treatmentNotesEn": "Check the semicircular canals and otolith position",
+          "notesEn": "Triggered by changes in head position, each episode lasting seconds to about a minute. Can be treated with otolith repositioning maneuvers."
         },
         {
           "id": "vertigo_meniere",
@@ -1806,7 +3138,17 @@
             "前庭"
           ],
           "treatmentNotes": "內耳 + 前庭 + 耳蝸，加上發炎4訊號",
-          "notes": "三大特徵：眩暈、耳鳴、聽力下降。每次發作數十分鐘至數小時。"
+          "notes": "三大特徵：眩暈、耳鳴、聽力下降。每次發作數十分鐘至數小時。",
+          "categoryEn": "Meniere's disease",
+          "descriptionEn": "Abnormal inner ear lymph fluid causing recurrent vertigo",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Inner ear",
+            "Cochlea",
+            "Vestibule"
+          ],
+          "treatmentNotesEn": "Inner ear + vestibule + cochlea, plus the 4 inflammation signals",
+          "notesEn": "Three hallmark features: vertigo, tinnitus, and hearing loss. Each episode lasts tens of minutes to several hours."
         },
         {
           "id": "vertigo_vestibular_neuritis",
@@ -1820,8 +3162,26 @@
             "內耳"
           ],
           "treatmentNotes": "Check 前庭神經感染與發炎",
-          "notes": "常在上呼吸道感染後發生，劇烈眩暈持續數天。"
+          "notes": "常在上呼吸道感染後發生，劇烈眩暈持續數天。",
+          "categoryEn": "Vestibular neuritis",
+          "descriptionEn": "Inflammation of the vestibular nerve causing acute vertigo",
+          "pathogensEn": [
+            "Herpes simplex virus"
+          ],
+          "bodyPartsEn": [
+            "Vestibular nerve",
+            "Inner ear"
+          ],
+          "treatmentNotesEn": "Check for vestibular nerve infection and inflammation",
+          "notesEn": "Often occurs after an upper respiratory infection, with intense vertigo lasting several days."
         }
+      ],
+      "nameEn": "Vertigo",
+      "aliasesEn": [
+        "Room spinning",
+        "Spinning sensation",
+        "Meniere's",
+        "Vestibular problem"
       ]
     },
     {
@@ -1846,7 +3206,17 @@
             "心肌"
           ],
           "treatmentNotes": "Check 心臟、冠狀動脈、心肌發炎狀態",
-          "notes": "活動時加重、休息緩解，需排除心絞痛。伴隨冒冷汗、左肩痛需立即就醫。"
+          "notes": "活動時加重、休息緩解，需排除心絞痛。伴隨冒冷汗、左肩痛需立即就醫。",
+          "categoryEn": "Cardiac",
+          "descriptionEn": "Inadequate cardiac blood supply or myocardial problem",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Heart",
+            "Coronary arteries",
+            "Myocardium"
+          ],
+          "treatmentNotesEn": "Check the heart, coronary arteries, and myocardial inflammation status",
+          "notesEn": "Worsens with activity and eases with rest — angina must be ruled out. Accompanied by cold sweats or left shoulder pain, seek medical care immediately."
         },
         {
           "id": "chest_respiratory",
@@ -1859,7 +3229,17 @@
             "肋膜"
           ],
           "treatmentNotes": "Check 支氣管與肺部狀態",
-          "notes": "氣喘、肋膜炎也可引起胸悶。"
+          "notes": "氣喘、肋膜炎也可引起胸悶。",
+          "categoryEn": "Respiratory",
+          "descriptionEn": "Bronchospasm or lung problem",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Bronchi",
+            "Lungs",
+            "Pleura"
+          ],
+          "treatmentNotesEn": "Check the status of the bronchi and lungs",
+          "notesEn": "Asthma and pleuritis can also cause chest tightness."
         },
         {
           "id": "chest_anxiety",
@@ -1872,8 +3252,26 @@
             "胸廓"
           ],
           "treatmentNotes": "Check 自律神經平衡，杏仁核 + 發炎4訊號",
-          "notes": "伴隨心跳加速、呼吸急促、手腳麻等。焦慮症與恐慌發作常見症狀。"
+          "notes": "伴隨心跳加速、呼吸急促、手腳麻等。焦慮症與恐慌發作常見症狀。",
+          "categoryEn": "Anxiety",
+          "descriptionEn": "Autonomic nervous system dysregulation causing a sensation of chest tightness",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Sympathetic nervous system",
+            "Heart",
+            "Thorax"
+          ],
+          "treatmentNotesEn": "Check autonomic nervous system balance, amygdala + 4 inflammation signals",
+          "notesEn": "Accompanied by a racing heart, rapid breathing, numbness in the hands and feet, etc. A common symptom of anxiety disorder and panic attacks."
         }
+      ],
+      "nameEn": "Chest tightness",
+      "aliasesEn": [
+        "Tight chest",
+        "Chest pressure",
+        "Stuffy chest feeling",
+        "Chest discomfort",
+        "Pressure sensation in chest"
       ]
     },
     {
@@ -1898,7 +3296,17 @@
             "房室結"
           ],
           "treatmentNotes": "Check 心臟電傳導系統，加上發炎4訊號",
-          "notes": "心房顫動、心室早期收縮為常見類型。"
+          "notes": "心房顫動、心室早期收縮為常見類型。",
+          "categoryEn": "Arrhythmia",
+          "descriptionEn": "Abnormality of the heart's electrical conduction system",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Heart",
+            "Sinoatrial node",
+            "Atrioventricular node"
+          ],
+          "treatmentNotesEn": "Check the heart's electrical conduction system, plus the 4 inflammation signals",
+          "notesEn": "Atrial fibrillation and premature ventricular contractions are common types."
         },
         {
           "id": "palpitation_thyroid",
@@ -1910,7 +3318,16 @@
             "心臟"
           ],
           "treatmentNotes": "Check 甲狀腺功能",
-          "notes": "伴隨手抖、體重下降、怕熱、眼凸等症狀。"
+          "notes": "伴隨手抖、體重下降、怕熱、眼凸等症狀。",
+          "categoryEn": "Hyperthyroidism",
+          "descriptionEn": "Excess thyroid hormone accelerating the heartbeat",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Thyroid",
+            "Heart"
+          ],
+          "treatmentNotesEn": "Check thyroid function",
+          "notesEn": "Accompanied by hand tremor, weight loss, heat intolerance, bulging eyes, and other symptoms."
         },
         {
           "id": "palpitation_anxiety",
@@ -1923,8 +3340,26 @@
             "腎上腺"
           ],
           "treatmentNotes": "腎上腺 + 交感神經 + 杏仁核",
-          "notes": "咖啡因過量也可引發。"
+          "notes": "咖啡因過量也可引發。",
+          "categoryEn": "Anxiety and stress",
+          "descriptionEn": "Excessive sympathetic nervous system activation",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Sympathetic nervous system",
+            "Heart",
+            "Adrenal gland"
+          ],
+          "treatmentNotesEn": "Adrenal + sympathetic nervous system + amygdala",
+          "notesEn": "Excessive caffeine intake can also trigger this."
         }
+      ],
+      "nameEn": "Palpitations",
+      "aliasesEn": [
+        "Racing heart",
+        "Heart beating irregularly",
+        "Irregular heartbeat",
+        "Pounding heart",
+        "Heart beating very fast"
       ]
     },
     {
@@ -1950,7 +3385,17 @@
             "筋膜"
           ],
           "treatmentNotes": "發炎4訊號 + 腰部肌肉筋膜 + 止痛",
-          "notes": "最常見的腰痛原因。久坐、姿勢不良、突然用力搬重物。"
+          "notes": "最常見的腰痛原因。久坐、姿勢不良、突然用力搬重物。",
+          "categoryEn": "Muscle and fascia",
+          "descriptionEn": "Strain of the lower back muscles or inflammation of the fascia",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Lower back muscles",
+            "Lumbar spine",
+            "Fascia"
+          ],
+          "treatmentNotesEn": "4 inflammation signals + lower back muscles and fascia + pain relief",
+          "notesEn": "The most common cause of lower back pain. Prolonged sitting, poor posture, or suddenly lifting a heavy object."
         },
         {
           "id": "lbp_disc",
@@ -1963,7 +3408,17 @@
             "坐骨神經"
           ],
           "treatmentNotes": "Check 腰椎間盤、坐骨神經壓迫，加上發炎4訊號",
-          "notes": "疼痛可能放射到臀部和腿部（坐骨神經痛）。"
+          "notes": "疼痛可能放射到臀部和腿部（坐骨神經痛）。",
+          "categoryEn": "Intervertebral disc",
+          "descriptionEn": "Herniated lumbar intervertebral disc compressing a nerve",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Lumbar spine",
+            "Intervertebral disc",
+            "Sciatic nerve"
+          ],
+          "treatmentNotesEn": "Check the lumbar intervertebral disc and sciatic nerve compression, plus the 4 inflammation signals",
+          "notesEn": "Pain may radiate to the buttocks and legs (sciatica)."
         },
         {
           "id": "lbp_kidney",
@@ -1978,8 +3433,29 @@
             "輸尿管"
           ],
           "treatmentNotes": "Check 腎臟感染狀態",
-          "notes": "腎結石的痛常為劇烈絞痛，伴隨血尿。腎臟感染伴發燒、頻尿。"
+          "notes": "腎結石的痛常為劇烈絞痛，伴隨血尿。腎臟感染伴發燒、頻尿。",
+          "categoryEn": "Kidney",
+          "descriptionEn": "Kidney infection or kidney stones causing lower back pain",
+          "pathogensEn": [
+            "Escherichia coli",
+            "Klebsiella"
+          ],
+          "bodyPartsEn": [
+            "Kidneys",
+            "Ureters"
+          ],
+          "treatmentNotesEn": "Check kidney infection status",
+          "notesEn": "Kidney stone pain is often a severe, colicky pain accompanied by blood in the urine. A kidney infection comes with fever and frequent urination."
         }
+      ],
+      "nameEn": "Lower back pain",
+      "aliasesEn": [
+        "Sore lower back",
+        "Aching lower back",
+        "Lumbar back pain",
+        "Thrown-out back",
+        "Lumbar spine pain",
+        "Lower back pain"
       ]
     },
     {
@@ -2006,7 +3482,19 @@
             "斜方肌"
           ],
           "treatmentNotes": "發炎4訊號 + 背部肌肉群 + 脊椎",
-          "notes": "長期駝背、低頭族常見。膏肓痛位於兩肩胛骨之間。"
+          "notes": "長期駝背、低頭族常見。膏肓痛位於兩肩胛骨之間。",
+          "categoryEn": "Muscle and posture",
+          "descriptionEn": "Tense back muscles or poor posture",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Back muscles",
+            "Shoulder blade",
+            "Thoracic spine",
+            "Rhomboid muscles",
+            "Trapezius muscle"
+          ],
+          "treatmentNotesEn": "4 inflammation signals + back muscle group + spine",
+          "notesEn": "Common among those with long-term poor posture or heavy phone use (\"tech neck\"). Pain between the shoulder blades is located between the two scapulae."
         },
         {
           "id": "back_spine",
@@ -2019,8 +3507,26 @@
             "椎間盤"
           ],
           "treatmentNotes": "Check 胸椎排列與椎間盤狀態",
-          "notes": ""
+          "notes": "",
+          "categoryEn": "Spine",
+          "descriptionEn": "Thoracic spine or spinal problem",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Thoracic spine",
+            "Spine",
+            "Intervertebral disc"
+          ],
+          "treatmentNotesEn": "Check thoracic spine alignment and intervertebral disc status",
+          "notesEn": ""
         }
+      ],
+      "nameEn": "Back pain",
+      "aliasesEn": [
+        "Upper back pain",
+        "Pain between the shoulder blades",
+        "Pain in the back",
+        "Back soreness",
+        "Shoulder blade pain"
       ]
     },
     {
@@ -2048,7 +3554,18 @@
             "胸鎖乳突肌"
           ],
           "treatmentNotes": "發炎4訊號 + 肩頸肌肉群 + 脊椎",
-          "notes": "低頭族、久坐辦公室族最常見的問題。"
+          "notes": "低頭族、久坐辦公室族最常見的問題。",
+          "categoryEn": "Muscle tension",
+          "descriptionEn": "Chronic tension in the neck and shoulder muscles, poor posture",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Trapezius muscle",
+            "Cervical spine",
+            "Levator scapulae muscle",
+            "Sternocleidomastoid muscle"
+          ],
+          "treatmentNotesEn": "4 inflammation signals + neck and shoulder muscle group + spine",
+          "notesEn": "The most common issue among heavy phone users and office workers who sit for long periods."
         },
         {
           "id": "neck_cervical",
@@ -2061,8 +3578,28 @@
             "頸部神經"
           ],
           "treatmentNotes": "Check 頸椎排列、椎間盤、神經壓迫",
-          "notes": "嚴重時可能壓迫神經導致手麻。"
+          "notes": "嚴重時可能壓迫神經導致手麻。",
+          "categoryEn": "Cervical spine",
+          "descriptionEn": "Cervical spine degeneration or intervertebral disc problem",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Cervical spine",
+            "Intervertebral disc",
+            "Cervical nerves"
+          ],
+          "treatmentNotesEn": "Check cervical spine alignment, intervertebral disc, and nerve compression",
+          "notesEn": "In severe cases, nerve compression may cause numbness in the hand."
         }
+      ],
+      "nameEn": "Neck and shoulder pain",
+      "aliasesEn": [
+        "Shoulder pain",
+        "Neck pain",
+        "Cervical pain",
+        "Stiff neck and shoulders",
+        "Stiff neck",
+        "Wry neck",
+        "Sore shoulder"
       ]
     },
     {
@@ -2086,7 +3623,16 @@
             "血液"
           ],
           "treatmentNotes": "Check 電解質平衡，補充鈣鎂鉀",
-          "notes": "夜間小腿抽筋常與缺鈣鎂有關。大量流汗後也易發生。"
+          "notes": "夜間小腿抽筋常與缺鈣鎂有關。大量流汗後也易發生。",
+          "categoryEn": "Electrolyte imbalance",
+          "descriptionEn": "Insufficient calcium, magnesium, potassium, or other electrolytes",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Muscle",
+            "Blood"
+          ],
+          "treatmentNotesEn": "Check electrolyte balance; supplement calcium, magnesium, and potassium",
+          "notesEn": "Nighttime calf cramps are often related to calcium and magnesium deficiency. Also prone to occur after heavy sweating."
         },
         {
           "id": "cramp_circulation",
@@ -2098,8 +3644,25 @@
             "肌肉"
           ],
           "treatmentNotes": "Check 局部血液循環",
-          "notes": "久站、久坐、寒冷時較常發生。"
+          "notes": "久站、久坐、寒冷時較常發生。",
+          "categoryEn": "Blood circulation",
+          "descriptionEn": "Poor local blood circulation",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Blood vessels",
+            "Muscle"
+          ],
+          "treatmentNotesEn": "Check local blood circulation",
+          "notesEn": "More common with prolonged standing, prolonged sitting, or in cold conditions."
         }
+      ],
+      "nameEn": "Muscle cramp",
+      "aliasesEn": [
+        "Leg cramp",
+        "Calf cramp",
+        "Muscle spasm",
+        "Nighttime cramp",
+        "Foot cramp"
       ]
     },
     {
@@ -2126,7 +3689,18 @@
             "腕隧道"
           ],
           "treatmentNotes": "Check 神經壓迫點，加上發炎4訊號",
-          "notes": "腕隧道症候群（手麻）、頸椎壓迫（手臂麻）、腰椎壓迫（腿麻）為常見原因。"
+          "notes": "腕隧道症候群（手麻）、頸椎壓迫（手臂麻）、腰椎壓迫（腿麻）為常見原因。",
+          "categoryEn": "Nerve compression",
+          "descriptionEn": "Compression of a peripheral nerve",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Peripheral nerve",
+            "Cervical spine",
+            "Lumbar spine",
+            "Carpal tunnel"
+          ],
+          "treatmentNotesEn": "Check the nerve compression site, plus the 4 inflammation signals",
+          "notesEn": "Carpal tunnel syndrome (hand numbness), cervical spine compression (arm numbness), and lumbar spine compression (leg numbness) are common causes."
         },
         {
           "id": "numbness_circulation",
@@ -2139,7 +3713,17 @@
             "腳趾"
           ],
           "treatmentNotes": "Check 末梢血液循環",
-          "notes": "天冷時更明顯。糖尿病患者需注意周邊神經病變。"
+          "notes": "天冷時更明顯。糖尿病患者需注意周邊神經病變。",
+          "categoryEn": "Blood circulation",
+          "descriptionEn": "Poor peripheral blood circulation",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Peripheral blood vessels",
+            "Fingers",
+            "Toes"
+          ],
+          "treatmentNotesEn": "Check peripheral blood circulation",
+          "notesEn": "More pronounced in cold weather. Diabetic patients should watch for peripheral neuropathy."
         },
         {
           "id": "numbness_diabetes",
@@ -2152,8 +3736,27 @@
             "腳"
           ],
           "treatmentNotes": "Check 血糖控制與周邊神經狀態",
-          "notes": "通常從腳趾開始，呈手套襪套分布。"
+          "notes": "通常從腳趾開始，呈手套襪套分布。",
+          "categoryEn": "Diabetic neuropathy",
+          "descriptionEn": "High blood sugar damaging peripheral nerves",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Peripheral nerve",
+            "Hands",
+            "Feet"
+          ],
+          "treatmentNotesEn": "Check blood sugar control and peripheral nerve status",
+          "notesEn": "Usually starts at the toes, in a glove-and-stocking distribution."
         }
+      ],
+      "nameEn": "Numbness in hands and feet",
+      "aliasesEn": [
+        "Numb hands",
+        "Numb feet",
+        "Numb fingers",
+        "Numbness",
+        "Tingling and numb hands and feet",
+        "Tingling sensation"
       ]
     },
     {
@@ -2184,7 +3787,20 @@
             "全身"
           ],
           "treatmentNotes": "Check 殘存感染，加上發炎4訊號。Covid 長新冠需特別注意。",
-          "notes": "Long COVID 的主要症狀之一。EB病毒感染後也常見持續疲勞。"
+          "notes": "Long COVID 的主要症狀之一。EB病毒感染後也常見持續疲勞。",
+          "categoryEn": "Post-infection fatigue",
+          "descriptionEn": "Fatigue caused by immune system depletion after an infection",
+          "pathogensEn": [
+            "EBV",
+            "COVID",
+            "Influenza A"
+          ],
+          "bodyPartsEn": [
+            "Immune system",
+            "Whole body"
+          ],
+          "treatmentNotesEn": "Check for residual infection, plus the 4 inflammation signals. Pay special attention to long COVID.",
+          "notesEn": "One of the main symptoms of long COVID. Persistent fatigue is also common after EBV infection."
         },
         {
           "id": "fatigue_anemia",
@@ -2196,7 +3812,16 @@
             "骨髓"
           ],
           "treatmentNotes": "Check 鐵質、維生素B12、葉酸",
-          "notes": "女性月經量大者常見缺鐵性貧血。"
+          "notes": "女性月經量大者常見缺鐵性貧血。",
+          "categoryEn": "Anemia",
+          "descriptionEn": "Insufficient hemoglobin leading to tissue hypoxia",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Blood",
+            "Bone marrow"
+          ],
+          "treatmentNotesEn": "Check iron, vitamin B12, and folate",
+          "notesEn": "Iron-deficiency anemia is common in women with heavy menstrual flow."
         },
         {
           "id": "fatigue_thyroid",
@@ -2207,7 +3832,15 @@
             "甲狀腺"
           ],
           "treatmentNotes": "Check 甲狀腺功能",
-          "notes": "伴隨怕冷、體重增加、便秘、皮膚乾燥。"
+          "notes": "伴隨怕冷、體重增加、便秘、皮膚乾燥。",
+          "categoryEn": "Hypothyroidism",
+          "descriptionEn": "Insufficient thyroid hormone leading to reduced metabolism",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Thyroid"
+          ],
+          "treatmentNotesEn": "Check thyroid function",
+          "notesEn": "Accompanied by cold intolerance, weight gain, constipation, and dry skin."
         },
         {
           "id": "fatigue_sleep",
@@ -2219,8 +3852,28 @@
             "腎上腺"
           ],
           "treatmentNotes": "松果體 + 褪黑激素 + 腎上腺",
-          "notes": ""
+          "notes": "",
+          "categoryEn": "Sleep deprivation",
+          "descriptionEn": "Poor sleep quality or insufficient sleep time",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Pineal gland",
+            "Adrenal gland"
+          ],
+          "treatmentNotesEn": "Pineal gland + melatonin + adrenal gland",
+          "notesEn": ""
         }
+      ],
+      "nameEn": "Fatigue",
+      "aliasesEn": [
+        "Tired",
+        "So tired",
+        "Exhausted",
+        "Low energy",
+        "No strength",
+        "Whole-body weakness",
+        "Tires easily",
+        "Lethargy"
       ]
     },
     {
@@ -2251,7 +3904,23 @@
             "鼠蹊"
           ],
           "treatmentNotes": "找出感染源，Check 附近組織有無感染，加上發炎4訊號",
-          "notes": "感冒、牙齦發炎常引起頸部淋巴結腫大。多數為良性反應。"
+          "notes": "感冒、牙齦發炎常引起頸部淋巴結腫大。多數為良性反應。",
+          "categoryEn": "Infection",
+          "descriptionEn": "Local or systemic infection triggering reactive lymph node enlargement",
+          "pathogensEn": [
+            "Group A Streptococcus",
+            "Staphylococcus aureus",
+            "EBV",
+            "Mycobacterium tuberculosis"
+          ],
+          "bodyPartsEn": [
+            "Lymph nodes",
+            "Neck",
+            "Armpit",
+            "Groin"
+          ],
+          "treatmentNotesEn": "Identify the infectious source, check nearby tissue for infection, plus the 4 inflammation signals",
+          "notesEn": "Colds and gum inflammation often cause swollen neck lymph nodes. Most cases are benign reactions."
         },
         {
           "id": "lymph_autoimmune",
@@ -2263,8 +3932,25 @@
             "免疫系統"
           ],
           "treatmentNotes": "ID(+) + 介素20 + 雙氫青蒿素",
-          "notes": "紅斑性狼瘡、類風濕性關節炎等可引發。"
+          "notes": "紅斑性狼瘡、類風濕性關節炎等可引發。",
+          "categoryEn": "Autoimmune",
+          "descriptionEn": "Immune system dysfunction triggering lymph node enlargement",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Lymph nodes",
+            "Immune system"
+          ],
+          "treatmentNotesEn": "ID(+) + interleukin-20 + dihydroartemisinin",
+          "notesEn": "Can be caused by lupus erythematosus, rheumatoid arthritis, and similar conditions."
         }
+      ],
+      "nameEn": "Swollen lymph nodes",
+      "aliasesEn": [
+        "Swollen lymph",
+        "Enlarged lymph nodes",
+        "Neck lump",
+        "Armpit lump",
+        "Groin lump"
       ]
     },
     {
@@ -2300,7 +3986,26 @@
             "肥大細胞"
           ],
           "treatmentNotes": "腎上腺 + 過敏原 + 皮膚 + 發炎訊號。找出並避免過敏原。",
-          "notes": "肥大細胞釋放組織胺，導致皮膚膨疹、搔癢。通常6週內消退。食物過敏最常見：海鮮、蛋、奶、堅果。藥物：阿斯匹靈、NSAID、抗生素。"
+          "notes": "肥大細胞釋放組織胺，導致皮膚膨疹、搔癢。通常6週內消退。食物過敏最常見：海鮮、蛋、奶、堅果。藥物：阿斯匹靈、NSAID、抗生素。",
+          "categoryEn": "Acute allergy",
+          "descriptionEn": "Food, medication, or contact allergens triggering acute hives",
+          "pathogensEn": [
+            "Seafood",
+            "Egg",
+            "Milk",
+            "Nuts",
+            "NSAIDs",
+            "Antibiotics",
+            "Bee venom",
+            "Latex"
+          ],
+          "bodyPartsEn": [
+            "Skin",
+            "Dermis",
+            "Mast cells"
+          ],
+          "treatmentNotesEn": "Adrenal + allergen + skin + inflammation signals. Identify and avoid the allergen.",
+          "notesEn": "Mast cells release histamine, causing skin wheals and itching. Usually resolves within 6 weeks. Food allergies are the most common cause: seafood, egg, milk, nuts. Medications: aspirin, NSAIDs, antibiotics."
         },
         {
           "id": "urticaria_chronic",
@@ -2313,7 +4018,17 @@
             "肥大細胞"
           ],
           "treatmentNotes": "ID(+) + 介素20 + 皮膚 + 發炎4訊號。Check 自體免疫。",
-          "notes": "約50%慢性蕁麻疹與自體免疫有關（自體抗體攻擊肥大細胞上的IgE受體）。壓力、感染、荷爾蒙變化可能誘發。夜間常加重。"
+          "notes": "約50%慢性蕁麻疹與自體免疫有關（自體抗體攻擊肥大細胞上的IgE受體）。壓力、感染、荷爾蒙變化可能誘發。夜間常加重。",
+          "categoryEn": "Chronic spontaneous urticaria",
+          "descriptionEn": "Recurrent hives persisting for more than 6 weeks, usually with no clear identifiable allergen",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Skin",
+            "Immune system",
+            "Mast cells"
+          ],
+          "treatmentNotesEn": "ID(+) + interleukin-20 + skin + 4 inflammation signals. Check for autoimmunity.",
+          "notesEn": "About 50% of chronic urticaria cases are linked to autoimmunity (autoantibodies attacking IgE receptors on mast cells). Stress, infection, and hormonal changes may trigger it. Often worsens at night."
         },
         {
           "id": "urticaria_physical",
@@ -2330,7 +4045,21 @@
             "皮膚"
           ],
           "treatmentNotes": "腎上腺 + 物理刺激因子 + 皮膚 + 發炎訊號",
-          "notes": "冷刺激型：接觸冷水或冷空氣發作。膽鹼型：運動或情緒緊張流汗時小顆膨疹。皮膚劃紋症：皮膚被劃過後膨起。"
+          "notes": "冷刺激型：接觸冷水或冷空氣發作。膽鹼型：運動或情緒緊張流汗時小顆膨疹。皮膚劃紋症：皮膚被劃過後膨起。",
+          "categoryEn": "Physical urticaria",
+          "descriptionEn": "Triggered by physical stimuli (cold, heat, pressure, sunlight, exercise)",
+          "pathogensEn": [
+            "Cold",
+            "Heat",
+            "Sunlight",
+            "Pressure/friction",
+            "Sweating"
+          ],
+          "bodyPartsEn": [
+            "Skin"
+          ],
+          "treatmentNotesEn": "Adrenal + physical trigger factor + skin + inflammation signals",
+          "notesEn": "Cold-induced type: triggered by contact with cold water or cold air. Cholinergic type: small wheals when sweating from exercise or emotional stress. Dermatographism: skin raises into welts after being scratched."
         },
         {
           "id": "urticaria_infection",
@@ -2348,8 +4077,33 @@
             "腸道"
           ],
           "treatmentNotes": "找出感染源治療，同時處理皮膚發炎",
-          "notes": "慢性蕁麻疹需篩檢幽門螺旋桿菌感染、寄生蟲感染等隱藏感染源。"
+          "notes": "慢性蕁麻疹需篩檢幽門螺旋桿菌感染、寄生蟲感染等隱藏感染源。",
+          "categoryEn": "Infection-related",
+          "descriptionEn": "Infection triggering an immune response that causes hives",
+          "pathogensEn": [
+            "Helicobacter pylori",
+            "EBV",
+            "Hepatitis A virus",
+            "Parasites"
+          ],
+          "bodyPartsEn": [
+            "Skin",
+            "Immune system",
+            "Intestines"
+          ],
+          "treatmentNotesEn": "Identify and treat the infectious source while managing the skin inflammation",
+          "notesEn": "Chronic urticaria warrants screening for hidden infectious sources such as H. pylori and parasitic infection."
         }
+      ],
+      "nameEn": "Urticaria (hives)",
+      "aliasesEn": [
+        "Hives",
+        "Breaking out in welts",
+        "Patches of swollen skin",
+        "Urticaria",
+        "Welts",
+        "Puffy skin",
+        "Allergic rash"
       ]
     },
     {
@@ -2378,7 +4132,21 @@
             "表皮屏障"
           ],
           "treatmentNotes": "腎上腺 + 過敏原 + 皮膚 + 發炎訊號。絲聚蛋白、水通道蛋白修復皮膚屏障。",
-          "notes": "常合併過敏性鼻炎、氣喘（過敏三部曲）。好發於手肘內側、膝蓋後方。"
+          "notes": "常合併過敏性鼻炎、氣喘（過敏三部曲）。好發於手肘內側、膝蓋後方。",
+          "categoryEn": "Atopic",
+          "descriptionEn": "Abnormal skin barrier function and immune overreaction",
+          "pathogensEn": [
+            "Dust mites",
+            "Dust",
+            "Pollen",
+            "Cat/dog fur"
+          ],
+          "bodyPartsEn": [
+            "Skin",
+            "Epidermal barrier"
+          ],
+          "treatmentNotesEn": "Adrenal + allergen + skin + inflammation signals. Filaggrin and aquaporin repair the skin barrier.",
+          "notesEn": "Often co-occurs with allergic rhinitis and asthma (the atopic triad). Commonly affects the inner elbows and backs of the knees."
         },
         {
           "id": "eczema_contact",
@@ -2395,8 +4163,30 @@
             "皮膚"
           ],
           "treatmentNotes": "找出接觸過敏原，加上發炎4訊號 + 皮膚修復",
-          "notes": "接觸部位出現紅疹、水泡、脫皮。常見於手部（主婦濕疹）。"
+          "notes": "接觸部位出現紅疹、水泡、脫皮。常見於手部（主婦濕疹）。",
+          "categoryEn": "Contact",
+          "descriptionEn": "Triggered by contact with irritants or allergens",
+          "pathogensEn": [
+            "Nickel",
+            "Latex",
+            "Detergents",
+            "Fragrances",
+            "Preservatives"
+          ],
+          "bodyPartsEn": [
+            "Skin"
+          ],
+          "treatmentNotesEn": "Identify the contact allergen, plus the 4 inflammation signals + skin repair.",
+          "notesEn": "Redness, blisters, and peeling appear at the contact site. Commonly seen on the hands (housewife's eczema)."
         }
+      ],
+      "nameEn": "Eczema",
+      "aliasesEn": [
+        "Atopic Dermatitis",
+        "Dry, Itchy Skin",
+        "Scaling/Flaking Skin",
+        "Skin Peeling",
+        "Eczema Flare-up"
       ]
     },
     {
@@ -2423,8 +4213,28 @@
             "脊髓神經"
           ],
           "treatmentNotes": "Check 神經節病毒再活化，加上發炎4訊號。針對脊髓神經到皮膚路徑治療。",
-          "notes": "沿單側皮節分布的水泡與劇烈疼痛為特徵。免疫力下降時發作（壓力、老化、疾病）。疱疹後神經痛可持續數月。50歲以上建議接種疫苗。"
+          "notes": "沿單側皮節分布的水泡與劇烈疼痛為特徵。免疫力下降時發作（壓力、老化、疾病）。疱疹後神經痛可持續數月。50歲以上建議接種疫苗。",
+          "categoryEn": "Viral reactivation",
+          "descriptionEn": "Varicella-zoster virus reactivates after lying dormant in the ganglia",
+          "pathogensEn": [
+            "Varicella-zoster virus (VZV)"
+          ],
+          "bodyPartsEn": [
+            "Ganglia",
+            "Skin",
+            "Spinal nerves"
+          ],
+          "treatmentNotesEn": "Check for ganglion viral reactivation, plus the 4 inflammation signals. Treat along the spinal-nerve-to-skin pathway.",
+          "notesEn": "Characterized by blisters and severe pain distributed along a single dermatome. Flares when immunity drops (stress, aging, illness). Postherpetic neuralgia can last for months. Vaccination is recommended for those over 50."
         }
+      ],
+      "nameEn": "Shingles",
+      "aliasesEn": [
+        "Skin Snake (folk term)",
+        "Flying Snake (folk term)",
+        "Girdle Snake (folk term)",
+        "Herpes",
+        "Herpes Zoster"
       ]
     },
     {
@@ -2450,7 +4260,17 @@
             "嘴唇內側"
           ],
           "treatmentNotes": "Check 免疫功能，腎上腺 + 口腔黏膜 + 發炎4訊號",
-          "notes": "壓力大、睡眠不足、營養缺乏（B群、鐵、葉酸）時容易發生。"
+          "notes": "壓力大、睡眠不足、營養缺乏（B群、鐵、葉酸）時容易發生。",
+          "categoryEn": "Immune & Stress",
+          "descriptionEn": "Reduced immune function or stress causes ulceration of the oral mucosa",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Oral mucosa",
+            "Tongue",
+            "Inner lips"
+          ],
+          "treatmentNotesEn": "Check immune function; adrenal + oral mucosa + 4 inflammation signals.",
+          "notesEn": "Prone to occur with high stress, poor sleep, or nutrient deficiencies (B vitamins, iron, folate)."
         },
         {
           "id": "mouth_ulcer_virus",
@@ -2466,8 +4286,30 @@
             "咽喉"
           ],
           "treatmentNotes": "確認病毒類型，加上發炎4訊號",
-          "notes": "疱疹性口腔炎好發於幼兒。手足口病由腸病毒引起。"
+          "notes": "疱疹性口腔炎好發於幼兒。手足口病由腸病毒引起。",
+          "categoryEn": "Viral infection",
+          "descriptionEn": "Caused by herpes simplex virus or enterovirus",
+          "pathogensEn": [
+            "Herpes simplex virus (HSV)",
+            "Coxsackievirus",
+            "Enterovirus"
+          ],
+          "bodyPartsEn": [
+            "Oral mucosa",
+            "Throat"
+          ],
+          "treatmentNotesEn": "Confirm viral type, plus the 4 inflammation signals.",
+          "notesEn": "Herpetic stomatitis commonly affects young children. Hand-foot-mouth disease is caused by enterovirus."
         }
+      ],
+      "nameEn": "Mouth Ulcer",
+      "aliasesEn": [
+        "Canker Sore",
+        "Mouth Sore",
+        "Stomatitis",
+        "Tongue Sore",
+        "Mouth Ulceration",
+        "Aphthous Ulcer"
       ]
     },
     {
@@ -2492,7 +4334,17 @@
             "腸道肌肉"
           ],
           "treatmentNotes": "Check 腸道蠕動、腸道菌群平衡",
-          "notes": "水分與纖維攝取不足、久坐、忽視便意為常見原因。"
+          "notes": "水分與纖維攝取不足、久坐、忽視便意為常見原因。",
+          "categoryEn": "Functional",
+          "descriptionEn": "Slowed intestinal motility and insufficient dietary fiber",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Colon",
+            "Rectum",
+            "Intestinal muscles"
+          ],
+          "treatmentNotesEn": "Check intestinal motility and gut microbiome balance.",
+          "notesEn": "Common causes include insufficient water and fiber intake, prolonged sitting, and ignoring the urge to defecate."
         },
         {
           "id": "constipation_nerve",
@@ -2505,8 +4357,26 @@
             "大腸"
           ],
           "treatmentNotes": "副交感神經 + 腸道神經叢 + 發炎4訊號",
-          "notes": "甲狀腺低下也會引發便秘。"
+          "notes": "甲狀腺低下也會引發便秘。",
+          "categoryEn": "Neurological",
+          "descriptionEn": "Autonomic nervous system imbalance affecting intestinal motility",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Parasympathetic nerves",
+            "Enteric nerve plexus",
+            "Colon"
+          ],
+          "treatmentNotesEn": "Parasympathetic nerves + enteric nerve plexus + 4 inflammation signals.",
+          "notesEn": "Hypothyroidism can also cause constipation."
         }
+      ],
+      "nameEn": "Constipation",
+      "aliasesEn": [
+        "Difficulty Defecating",
+        "Can't Poop",
+        "Hard Stool",
+        "No Bowel Movement for Days",
+        "Irregular Bowel Movements"
       ]
     },
     {
@@ -2532,7 +4402,17 @@
             "大腸"
           ],
           "treatmentNotes": "Check 消化酵素分泌、腸道菌群",
-          "notes": "豆類、碳酸飲料、高油食物容易產氣。吃太快吞入空氣也會。"
+          "notes": "豆類、碳酸飲料、高油食物容易產氣。吃太快吞入空氣也會。",
+          "categoryEn": "Indigestion",
+          "descriptionEn": "Incomplete digestion of food produces excess gas",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Stomach",
+            "Small intestine",
+            "Colon"
+          ],
+          "treatmentNotesEn": "Check digestive enzyme secretion and gut microbiome.",
+          "notesEn": "Beans, carbonated drinks, and high-fat foods readily produce gas. Eating too fast and swallowing air can also cause it."
         },
         {
           "id": "bloating_sibo",
@@ -2544,8 +4424,26 @@
             "腸道菌群"
           ],
           "treatmentNotes": "Check 腸道菌群平衡",
-          "notes": "小腸細菌過度增生會導致慢性脹氣、腹瀉或便秘交替。"
+          "notes": "小腸細菌過度增生會導致慢性脹氣、腹瀉或便秘交替。",
+          "categoryEn": "Gut microbiome imbalance",
+          "descriptionEn": "Small intestinal bacterial overgrowth (SIBO)",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Small intestine",
+            "Gut microbiome"
+          ],
+          "treatmentNotesEn": "Check gut microbiome balance.",
+          "notesEn": "Small intestinal bacterial overgrowth can cause chronic bloating and alternating diarrhea or constipation."
         }
+      ],
+      "nameEn": "Bloating",
+      "aliasesEn": [
+        "Stomach Bloating",
+        "Feeling Bloated",
+        "Gastrointestinal Gas",
+        "Belching",
+        "Excessive Flatulence",
+        "Abdominal Distension"
       ]
     },
     {
@@ -2571,7 +4469,17 @@
             "胃"
           ],
           "treatmentNotes": "Check 賁門功能、食道黏膜發炎狀態，加上發炎4訊號",
-          "notes": "飯後躺下、吃太飽、肥胖、懷孕時加重。長期可導致食道發炎甚至巴瑞特食道。"
+          "notes": "飯後躺下、吃太飽、肥胖、懷孕時加重。長期可導致食道發炎甚至巴瑞特食道。",
+          "categoryEn": "Lower Esophageal Sphincter (Cardia) Relaxation",
+          "descriptionEn": "Lower esophageal sphincter dysfunction causes acid reflux",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Esophagus",
+            "Cardia",
+            "Stomach"
+          ],
+          "treatmentNotesEn": "Check cardia function and esophageal mucosal inflammation status, plus the 4 inflammation signals.",
+          "notesEn": "Worsened by lying down after meals, overeating, obesity, or pregnancy. Long-term reflux can lead to esophagitis or even Barrett's esophagus."
         },
         {
           "id": "gerd_hpylori",
@@ -2585,8 +4493,28 @@
             "食道"
           ],
           "treatmentNotes": "Check 幽門螺旋桿菌感染，加上發炎4訊號",
-          "notes": ""
+          "notes": "",
+          "categoryEn": "Helicobacter pylori",
+          "descriptionEn": "Helicobacter pylori infection causes abnormal stomach acid secretion",
+          "pathogensEn": [
+            "Helicobacter pylori"
+          ],
+          "bodyPartsEn": [
+            "Stomach",
+            "Esophagus"
+          ],
+          "treatmentNotesEn": "Check for Helicobacter pylori infection, plus the 4 inflammation signals.",
+          "notesEn": ""
         }
+      ],
+      "nameEn": "Gastroesophageal Reflux Disease (GERD)",
+      "aliasesEn": [
+        "Heartburn",
+        "Acid Reflux",
+        "Reflux",
+        "Burning Chest Sensation",
+        "Acid Regurgitation",
+        "Excess Stomach Acid"
       ]
     },
     {
@@ -2612,7 +4540,17 @@
             "眼瞼"
           ],
           "treatmentNotes": "Check 腎臟功能",
-          "notes": "晨起眼瞼浮腫為腎臟問題特徵之一。"
+          "notes": "晨起眼瞼浮腫為腎臟問題特徵之一。",
+          "categoryEn": "Renal",
+          "descriptionEn": "Poor kidney function causes fluid retention",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Kidneys",
+            "Lower limbs",
+            "Eyelids"
+          ],
+          "treatmentNotesEn": "Check kidney function.",
+          "notesEn": "Morning eyelid puffiness is a characteristic sign of kidney problems."
         },
         {
           "id": "edema_cardiac",
@@ -2625,7 +4563,17 @@
             "肺"
           ],
           "treatmentNotes": "Check 心臟功能",
-          "notes": "下肢水腫在傍晚加重、按壓有凹陷為心因性水腫特徵。"
+          "notes": "下肢水腫在傍晚加重、按壓有凹陷為心因性水腫特徵。",
+          "categoryEn": "Cardiac",
+          "descriptionEn": "Insufficient cardiac pump function causes fluid retention",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Heart",
+            "Lower limbs",
+            "Lungs"
+          ],
+          "treatmentNotesEn": "Check cardiac function.",
+          "notesEn": "Lower limb edema that worsens in the evening and pits on pressure is characteristic of cardiac edema."
         },
         {
           "id": "edema_lymph",
@@ -2637,8 +4585,26 @@
             "淋巴結"
           ],
           "treatmentNotes": "Check 淋巴循環",
-          "notes": "單側肢體水腫需考慮淋巴水腫。"
+          "notes": "單側肢體水腫需考慮淋巴水腫。",
+          "categoryEn": "Lymphatic",
+          "descriptionEn": "Impaired lymphatic drainage",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Lymphatic vessels",
+            "Lymph nodes"
+          ],
+          "treatmentNotesEn": "Check lymphatic circulation.",
+          "notesEn": "Unilateral limb swelling should raise suspicion of lymphedema."
         }
+      ],
+      "nameEn": "Edema",
+      "aliasesEn": [
+        "Swelling",
+        "Puffiness",
+        "Swollen Feet",
+        "Swollen Eyelids",
+        "Swollen Legs",
+        "Swollen Hands"
       ]
     },
     {
@@ -2662,7 +4628,17 @@
             "腸道"
           ],
           "treatmentNotes": "Check 鐵質吸收、是否有慢性出血",
-          "notes": "最常見的貧血類型。月經量大、消化道出血、素食者需注意。"
+          "notes": "最常見的貧血類型。月經量大、消化道出血、素食者需注意。",
+          "categoryEn": "Iron deficiency",
+          "descriptionEn": "Insufficient iron intake or excessive iron loss",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Blood",
+            "Bone marrow",
+            "Intestines"
+          ],
+          "treatmentNotesEn": "Check iron absorption and whether there is chronic bleeding.",
+          "notesEn": "The most common type of anemia. Caution needed for heavy menstrual periods, gastrointestinal bleeding, and vegetarians."
         },
         {
           "id": "anemia_b12",
@@ -2675,8 +4651,25 @@
             "神經"
           ],
           "treatmentNotes": "Check B12與葉酸狀態",
-          "notes": "B12缺乏可合併神經症狀（手腳麻、步態不穩）。"
+          "notes": "B12缺乏可合併神經症狀（手腳麻、步態不穩）。",
+          "categoryEn": "Vitamin B12/Folate deficiency",
+          "descriptionEn": "Megaloblastic anemia",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Blood",
+            "Bone marrow",
+            "Nerves"
+          ],
+          "treatmentNotesEn": "Check B12 and folate status.",
+          "notesEn": "B12 deficiency can be accompanied by neurological symptoms (numbness in hands/feet, unsteady gait)."
         }
+      ],
+      "nameEn": "Anemia",
+      "aliasesEn": [
+        "Pale Complexion",
+        "Iron Deficiency",
+        "Dizziness with Pale Face",
+        "Low Hemoglobin"
       ]
     },
     {
@@ -2699,7 +4692,15 @@
             "甲狀腺"
           ],
           "treatmentNotes": "Check 甲狀腺功能",
-          "notes": "伴隨心悸、手抖、怕熱、眼凸。"
+          "notes": "伴隨心悸、手抖、怕熱、眼凸。",
+          "categoryEn": "Hyperthyroidism",
+          "descriptionEn": "Excess thyroid hormone accelerates metabolism",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Thyroid"
+          ],
+          "treatmentNotesEn": "Check thyroid function.",
+          "notesEn": "Accompanied by palpitations, hand tremors, heat intolerance, and bulging eyes."
         },
         {
           "id": "weight_loss_diabetes",
@@ -2711,7 +4712,16 @@
             "血液"
           ],
           "treatmentNotes": "Check 血糖與胰臟功能",
-          "notes": "三多一少：多吃、多喝、多尿、體重減少。"
+          "notes": "三多一少：多吃、多喝、多尿、體重減少。",
+          "categoryEn": "Diabetes",
+          "descriptionEn": "Poor blood sugar control causes weight loss",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Pancreas",
+            "Blood"
+          ],
+          "treatmentNotesEn": "Check blood glucose and pancreatic function.",
+          "notesEn": "'Three mores, one less': increased eating, increased drinking, increased urination, and decreased weight."
         },
         {
           "id": "weight_loss_infection",
@@ -2724,8 +4734,26 @@
             "全身"
           ],
           "treatmentNotes": "找出慢性感染源",
-          "notes": "不明原因持續消瘦需排除重大疾病。"
+          "notes": "不明原因持續消瘦需排除重大疾病。",
+          "categoryEn": "Chronic infection",
+          "descriptionEn": "Chronic infection depletes the body's energy",
+          "pathogensEn": [
+            "Mycobacterium tuberculosis"
+          ],
+          "bodyPartsEn": [
+            "Whole body"
+          ],
+          "treatmentNotesEn": "Identify the source of chronic infection.",
+          "notesEn": "Unexplained progressive weight loss warrants ruling out serious illness."
         }
+      ],
+      "nameEn": "Weight Loss",
+      "aliasesEn": [
+        "Getting Thinner",
+        "Lost Weight",
+        "Weight Reduction",
+        "Can't Gain Weight",
+        "Unexplained Weight Loss"
       ]
     },
     {
@@ -2750,7 +4778,16 @@
             "汗腺"
           ],
           "treatmentNotes": "Check 交感神經活性",
-          "notes": "原發性多汗常局部（手掌、腋下、腳底），與情緒、壓力有關。"
+          "notes": "原發性多汗常局部（手掌、腋下、腳底），與情緒、壓力有關。",
+          "categoryEn": "Sympathetic nervous system",
+          "descriptionEn": "Overactivation of the sympathetic nervous system",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Sympathetic nerves",
+            "Sweat glands"
+          ],
+          "treatmentNotesEn": "Check sympathetic nerve activity.",
+          "notesEn": "Primary hyperhidrosis is often localized (palms, armpits, soles) and related to emotions and stress."
         },
         {
           "id": "hyperhidrosis_thyroid",
@@ -2761,8 +4798,25 @@
             "甲狀腺"
           ],
           "treatmentNotes": "Check 甲狀腺功能",
-          "notes": "全身性多汗伴隨心悸、體重下降需檢查甲狀腺。夜間盜汗需排除感染。"
+          "notes": "全身性多汗伴隨心悸、體重下降需檢查甲狀腺。夜間盜汗需排除感染。",
+          "categoryEn": "Hyperthyroidism",
+          "descriptionEn": "Excess thyroid hormone causes hypermetabolism",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Thyroid"
+          ],
+          "treatmentNotesEn": "Check thyroid function.",
+          "notesEn": "Generalized sweating with palpitations and weight loss warrants a thyroid check. Night sweats warrant ruling out infection."
         }
+      ],
+      "nameEn": "Hyperhidrosis",
+      "aliasesEn": [
+        "Excessive Sweating",
+        "Sweaty Hands",
+        "Sweaty Feet",
+        "Night Sweats",
+        "Sweats Easily",
+        "Profuse Sweating"
       ]
     },
     {
@@ -2785,7 +4839,16 @@
             "口腔"
           ],
           "treatmentNotes": "Check 使用藥物與唾液腺功能",
-          "notes": "抗組織胺、抗憂鬱藥、利尿劑、降血壓藥常見副作用。"
+          "notes": "抗組織胺、抗憂鬱藥、利尿劑、降血壓藥常見副作用。",
+          "categoryEn": "Medication side effect",
+          "descriptionEn": "Medication reduces saliva secretion",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Salivary glands",
+            "Oral cavity"
+          ],
+          "treatmentNotesEn": "Check medications in use and salivary gland function.",
+          "notesEn": "A common side effect of antihistamines, antidepressants, diuretics, and antihypertensives."
         },
         {
           "id": "dry_mouth_sjogren",
@@ -2797,7 +4860,16 @@
             "淚腺"
           ],
           "treatmentNotes": "ID(+) + 介素20 + 唾液腺 + 淚腺 + 發炎4訊號",
-          "notes": "修格蘭氏症候群：口乾 + 眼乾。常合併其他自體免疫疾病。"
+          "notes": "修格蘭氏症候群：口乾 + 眼乾。常合併其他自體免疫疾病。",
+          "categoryEn": "Sjögren's Syndrome",
+          "descriptionEn": "Autoimmune attack on the salivary and lacrimal glands",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Salivary glands",
+            "Lacrimal glands"
+          ],
+          "treatmentNotesEn": "ID(+) + Interleukin-20 + salivary glands + lacrimal glands + 4 inflammation signals.",
+          "notesEn": "Sjögren's syndrome: dry mouth + dry eyes. Often co-occurs with other autoimmune diseases."
         },
         {
           "id": "dry_mouth_diabetes",
@@ -2809,8 +4881,24 @@
             "血液"
           ],
           "treatmentNotes": "Check 血糖",
-          "notes": "多喝多尿伴口乾需考慮糖尿病。"
+          "notes": "多喝多尿伴口乾需考慮糖尿病。",
+          "categoryEn": "Diabetes",
+          "descriptionEn": "High blood sugar causes dehydration and dry mouth",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Salivary glands",
+            "Blood"
+          ],
+          "treatmentNotesEn": "Check blood sugar.",
+          "notesEn": "Increased thirst and urination with dry mouth should prompt consideration of diabetes."
         }
+      ],
+      "nameEn": "Dry Mouth",
+      "aliasesEn": [
+        "Dry Mouth Feeling",
+        "Thirst",
+        "Parched Mouth",
+        "Reduced Saliva"
       ]
     },
     {
@@ -2833,7 +4921,17 @@
             "鼻黏膜"
           ],
           "treatmentNotes": "Check 鼻腔黏膜狀態",
-          "notes": "挖鼻孔、空氣乾燥、鼻中隔偏曲為常見原因。多為前鼻出血（利特爾區）。"
+          "notes": "挖鼻孔、空氣乾燥、鼻中隔偏曲為常見原因。多為前鼻出血（利特爾區）。",
+          "categoryEn": "Local",
+          "descriptionEn": "Bleeding from dry or injured nasal mucosa",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Nasal cavity",
+            "Nasal septum",
+            "Nasal mucosa"
+          ],
+          "treatmentNotesEn": "Check the condition of the nasal mucosa.",
+          "notesEn": "Nose picking, dry air, and a deviated septum are common causes. Most cases are anterior nosebleeds (Little's area)."
         },
         {
           "id": "nosebleed_systemic",
@@ -2845,8 +4943,23 @@
             "血小板"
           ],
           "treatmentNotes": "Check 血壓與凝血功能",
-          "notes": "反覆或大量鼻血需排除凝血異常。服用抗凝血藥物者風險增加。"
+          "notes": "反覆或大量鼻血需排除凝血異常。服用抗凝血藥物者風險增加。",
+          "categoryEn": "Systemic",
+          "descriptionEn": "Hypertension or coagulation disorders",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Blood vessels",
+            "Platelets"
+          ],
+          "treatmentNotesEn": "Check blood pressure and coagulation function.",
+          "notesEn": "Recurrent or heavy nosebleeds warrant ruling out a coagulation disorder. Risk is increased in those taking anticoagulant medication."
         }
+      ],
+      "nameEn": "Nosebleed",
+      "aliasesEn": [
+        "Nasal Bleeding",
+        "Epistaxis",
+        "Bleeding Nose"
       ]
     },
     {
@@ -2874,7 +4987,20 @@
             "牙本質"
           ],
           "treatmentNotes": "Check 牙齒感染，往深層牙髓、神經找",
-          "notes": "冷熱刺激痛為早期，自發性抽痛可能已達牙髓炎。"
+          "notes": "冷熱刺激痛為早期，自發性抽痛可能已達牙髓炎。",
+          "categoryEn": "Cavity",
+          "descriptionEn": "Tooth decay invading the dentin or pulp",
+          "pathogensEn": [
+            "Streptococcus mutans",
+            "Lactobacillus"
+          ],
+          "bodyPartsEn": [
+            "Teeth",
+            "Dental pulp",
+            "Dentin"
+          ],
+          "treatmentNotesEn": "Check for dental infection, looking deeper toward the pulp and nerve.",
+          "notesEn": "Pain triggered by hot/cold is an early sign; spontaneous throbbing pain may indicate pulpitis has already developed."
         },
         {
           "id": "toothache_abscess",
@@ -2891,8 +5017,30 @@
             "下顎骨"
           ],
           "treatmentNotes": "Check 牙根尖與牙周感染，加上發炎4訊號",
-          "notes": "持續劇痛、牙齦腫脹、可能發燒。嚴重可能擴散至顏面蜂窩組織炎。"
+          "notes": "持續劇痛、牙齦腫脹、可能發燒。嚴重可能擴散至顏面蜂窩組織炎。",
+          "categoryEn": "Dental abscess",
+          "descriptionEn": "Periapical or periodontal abscess",
+          "pathogensEn": [
+            "Anaerobic bacteria",
+            "Staphylococcus aureus",
+            "Group A Streptococcus"
+          ],
+          "bodyPartsEn": [
+            "Tooth root",
+            "Periodontium",
+            "Mandible"
+          ],
+          "treatmentNotesEn": "Check for periapical and periodontal infection, plus the 4 inflammation signals.",
+          "notesEn": "Persistent severe pain, gum swelling, and possible fever. Severe cases may spread to facial cellulitis."
         }
+      ],
+      "nameEn": "Toothache",
+      "aliasesEn": [
+        "Tooth Pain",
+        "Cavity Pain",
+        "Pulpitis",
+        "Dental Nerve Pain",
+        "Pain When Biting"
       ]
     },
     {
@@ -2915,7 +5063,16 @@
             "大腸"
           ],
           "treatmentNotes": "Check 腸道蠕動與菌群",
-          "notes": "與脹氣重疊但腹脹更強調整體腹部膨隆感。"
+          "notes": "與脹氣重疊但腹脹更強調整體腹部膨隆感。",
+          "categoryEn": "Gas",
+          "descriptionEn": "Excess intestinal gas",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Intestines",
+            "Colon"
+          ],
+          "treatmentNotesEn": "Check intestinal motility and microbiome.",
+          "notesEn": "Overlaps with bloating, but abdominal distension emphasizes an overall sense of abdominal fullness."
         },
         {
           "id": "abd_liver",
@@ -2927,8 +5084,24 @@
             "腹膜"
           ],
           "treatmentNotes": "Check 肝臟功能",
-          "notes": "腹水伴下肢水腫需排除肝硬化。"
+          "notes": "腹水伴下肢水腫需排除肝硬化。",
+          "categoryEn": "Liver",
+          "descriptionEn": "Cirrhosis or liver disease causing ascites",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Liver",
+            "Peritoneum"
+          ],
+          "treatmentNotesEn": "Check liver function.",
+          "notesEn": "Ascites with lower limb edema warrants ruling out cirrhosis."
         }
+      ],
+      "nameEn": "Abdominal Distension",
+      "aliasesEn": [
+        "Big Belly",
+        "Protruding Lower Belly",
+        "Abdominal Swelling",
+        "Hard Stomach"
       ]
     },
     {
@@ -2953,7 +5126,17 @@
             "全身"
           ],
           "treatmentNotes": "找出感染源治療",
-          "notes": "感冒、腸胃炎時常見。"
+          "notes": "感冒、腸胃炎時常見。",
+          "categoryEn": "Infection",
+          "descriptionEn": "Acute infection causes decreased appetite",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Stomach",
+            "Liver",
+            "Whole body"
+          ],
+          "treatmentNotesEn": "Identify and treat the source of infection.",
+          "notesEn": "Common with colds and gastroenteritis."
         },
         {
           "id": "appetite_liver",
@@ -2968,7 +5151,19 @@
             "膽"
           ],
           "treatmentNotes": "Check 肝臟與膽功能",
-          "notes": "持續食慾不振伴疲勞、黃疸需檢查肝功能。"
+          "notes": "持續食慾不振伴疲勞、黃疸需檢查肝功能。",
+          "categoryEn": "Liver",
+          "descriptionEn": "Abnormal liver function affects digestion and appetite",
+          "pathogensEn": [
+            "Hepatitis B virus",
+            "Hepatitis C virus"
+          ],
+          "bodyPartsEn": [
+            "Liver",
+            "Gallbladder"
+          ],
+          "treatmentNotesEn": "Check liver and gallbladder function.",
+          "notesEn": "Persistent poor appetite with fatigue and jaundice warrants a liver function check."
         },
         {
           "id": "appetite_emotion",
@@ -2980,8 +5175,25 @@
             "下視丘"
           ],
           "treatmentNotes": "杏仁核 + 下視丘 + 發炎4訊號",
-          "notes": ""
+          "notes": "",
+          "categoryEn": "Emotional",
+          "descriptionEn": "Stress, anxiety, or depression affecting appetite",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Amygdala",
+            "Hypothalamus"
+          ],
+          "treatmentNotesEn": "Amygdala + hypothalamus + 4 inflammation signals.",
+          "notesEn": ""
         }
+      ],
+      "nameEn": "Poor Appetite",
+      "aliasesEn": [
+        "Don't Feel Like Eating",
+        "No Appetite",
+        "Can't Eat",
+        "Poor Appetite",
+        "Anorexia"
       ]
     },
     {
@@ -3006,7 +5218,16 @@
             "頭皮"
           ],
           "treatmentNotes": "Check 荷爾蒙平衡（DHT）",
-          "notes": "雄性禿為最常見落髮，男女皆可發生。"
+          "notes": "雄性禿為最常見落髮，男女皆可發生。",
+          "categoryEn": "Hormonal",
+          "descriptionEn": "Androgens cause hair follicle shrinkage",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Hair follicles",
+            "Scalp"
+          ],
+          "treatmentNotesEn": "Check hormone balance (DHT).",
+          "notesEn": "Androgenetic alopecia is the most common type of hair loss and can occur in both men and women."
         },
         {
           "id": "hair_autoimmune",
@@ -3018,7 +5239,16 @@
             "免疫系統"
           ],
           "treatmentNotes": "ID(+) + 介素20 + 毛囊 + 發炎4訊號",
-          "notes": "圓形禿為突發性圓形脫髮區塊，常與壓力有關。"
+          "notes": "圓形禿為突發性圓形脫髮區塊，常與壓力有關。",
+          "categoryEn": "Autoimmune",
+          "descriptionEn": "Immune system attacks hair follicles (alopecia areata)",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Hair follicles",
+            "Immune system"
+          ],
+          "treatmentNotesEn": "ID(+) + Interleukin-20 + hair follicles + 4 inflammation signals.",
+          "notesEn": "Alopecia areata presents as sudden circular patches of hair loss, often related to stress."
         },
         {
           "id": "hair_stress",
@@ -3030,8 +5260,26 @@
             "血液"
           ],
           "treatmentNotes": "Check 鐵質、鋅、蛋白質、甲狀腺功能",
-          "notes": "產後掉髮、重大壓力事件後2-3個月開始大量落髮。甲狀腺低下也會。"
+          "notes": "產後掉髮、重大壓力事件後2-3個月開始大量落髮。甲狀腺低下也會。",
+          "categoryEn": "Stress & Nutrition",
+          "descriptionEn": "Stress or malnutrition causes telogen effluvium (resting-phase hair loss)",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Hair follicles",
+            "Blood"
+          ],
+          "treatmentNotesEn": "Check iron, zinc, protein, and thyroid function.",
+          "notesEn": "Postpartum hair loss and major stress events trigger heavy shedding starting 2-3 months later. Hypothyroidism can also cause this."
         }
+      ],
+      "nameEn": "Hair Loss",
+      "aliasesEn": [
+        "Losing Hair",
+        "Baldness",
+        "Thinning Hair",
+        "Reduced Hair Volume",
+        "Alopecia Areata",
+        "Hair Shedding"
       ]
     },
     {
@@ -3058,7 +5306,19 @@
             "甲床"
           ],
           "treatmentNotes": "Check 真菌感染，加上發炎4訊號",
-          "notes": "指甲變厚、變黃、易碎。腳趾甲比手指甲常見。"
+          "notes": "指甲變厚、變黃、易碎。腳趾甲比手指甲常見。",
+          "categoryEn": "Fungal infection",
+          "descriptionEn": "Fungal infection of the nail (onychomycosis)",
+          "pathogensEn": [
+            "Dermatophytes",
+            "Candida albicans"
+          ],
+          "bodyPartsEn": [
+            "Nails",
+            "Nail bed"
+          ],
+          "treatmentNotesEn": "Check for fungal infection, plus the 4 inflammation signals.",
+          "notesEn": "Nails become thickened, yellowed, and brittle. More common in toenails than fingernails."
         },
         {
           "id": "nail_nutrition",
@@ -3070,8 +5330,25 @@
             "血液"
           ],
           "treatmentNotes": "Check 鐵質、鋅、生物素狀態",
-          "notes": "匙狀甲（凹陷）可能為缺鐵。指甲易裂可能缺生物素。"
+          "notes": "匙狀甲（凹陷）可能為缺鐵。指甲易裂可能缺生物素。",
+          "categoryEn": "Nutrient deficiency",
+          "descriptionEn": "Deficiency in nutrients such as iron and zinc",
+          "pathogensEn": [],
+          "bodyPartsEn": [
+            "Nails",
+            "Blood"
+          ],
+          "treatmentNotesEn": "Check iron, zinc, and biotin status.",
+          "notesEn": "Spoon-shaped nails (koilonychia) may indicate iron deficiency. Brittle, splitting nails may indicate biotin deficiency."
         }
+      ],
+      "nameEn": "Nail Abnormality",
+      "aliasesEn": [
+        "Nail Discoloration",
+        "Thickened Nails",
+        "Brittle Nails",
+        "Nail Pitting",
+        "Fungal Nail Infection (Onychomycosis)"
       ]
     },
     {
@@ -3100,8 +5377,30 @@
             "腳趾間"
           ],
           "treatmentNotes": "Check 真菌感染，加上發炎4訊號",
-          "notes": "潮濕溫暖環境易感染。趾間糜爛型、水泡型、角化型。常與灰指甲合併。"
+          "notes": "潮濕溫暖環境易感染。趾間糜爛型、水泡型、角化型。常與灰指甲合併。",
+          "categoryEn": "Fungal infection",
+          "descriptionEn": "Dermatophyte infection of the foot skin",
+          "pathogensEn": [
+            "Dermatophytes",
+            "Trichophyton rubrum",
+            "Trichophyton mentagrophytes"
+          ],
+          "bodyPartsEn": [
+            "Foot skin",
+            "Between the toes"
+          ],
+          "treatmentNotesEn": "Check for fungal infection, plus the 4 inflammation signals.",
+          "notesEn": "Easily contracted in warm, moist environments. Types include interdigital (macerated), vesicular (blistering), and hyperkeratotic (moccasin-type). Often co-occurs with onychomycosis."
         }
+      ],
+      "nameEn": "Athlete's Foot",
+      "aliasesEn": [
+        "Itchy Feet",
+        "Itchy Toes",
+        "Tinea Pedis",
+        "Peeling Feet",
+        "Itchy Soles",
+        "Smelly Feet"
       ]
     }
   ],
@@ -3170,6 +5469,71 @@
     "parasites": [
       "豬帶絛蟲幼蟲",
       "陰道滴蟲"
+    ],
+    "bacteriaEn": [
+      "Group A Streptococcus",
+      "Streptococcus pneumoniae",
+      "Haemophilus influenzae",
+      "Chlamydophila pneumoniae",
+      "Mycoplasma",
+      "Staphylococcus saprophyticus",
+      "Staphylococcus aureus",
+      "Moraxella catarrhalis",
+      "Corynebacterium diphtheriae",
+      "Klebsiella",
+      "Gram-positive bacteria",
+      "Gram-negative bacteria",
+      "Acinetobacter calcoaceticus",
+      "Salmonella Typhi",
+      "Salmonella Paratyphi",
+      "Pseudomonas aeruginosa",
+      "Bordetella pertussis",
+      "Mycoplasma pneumoniae",
+      "Streptococcus mutans",
+      "Trichophyton rubrum",
+      "Trichophyton mentagrophytes"
+    ],
+    "virusesEn": [
+      "Rhinovirus",
+      "Adenovirus",
+      "Influenza A H3N2",
+      "Influenza A H1N1",
+      "H5N1",
+      "Influenza B",
+      "COVID-19 (SARS-CoV-2)",
+      "COVID-19 XFG (Stratus)",
+      "Parainfluenza virus",
+      "Coxsackievirus",
+      "Enterovirus",
+      "Enterovirus 71 (EV71)",
+      "Echovirus 11",
+      "Epstein-Barr virus (EBV)",
+      "Respiratory Syncytial Virus (RSV)",
+      "Poliovirus",
+      "Parvovirus B19",
+      "Nipah virus",
+      "Hantavirus",
+      "HHV-7 (Human Herpesvirus 7)",
+      "Norovirus",
+      "Rotavirus",
+      "Novel Influenza A H7N7",
+      "Monkeypox virus (Mpox)",
+      "Measles virus",
+      "Dengue virus (serotypes 1-4)",
+      "Herpes Simplex Virus (HSV)",
+      "Varicella-Zoster Virus (VZV)",
+      "Hepatitis B virus",
+      "Hepatitis C virus",
+      "Enterovirus 70"
+    ],
+    "fungiEn": [
+      "Mold (fungi)",
+      "Candida albicans",
+      "Dermatophytes"
+    ],
+    "parasitesEn": [
+      "Taenia solium larvae (pork tapeworm cysticercosis)",
+      "Trichomonas vaginalis"
     ]
   },
   "recentOutbreaks": {
@@ -3184,6 +5548,16 @@
       "立百病毒列為第五類法定傳染病（2026/4）",
       "麻疹境外移入增加（越南），2起本土群聚",
       "黴漿菌肺炎持續流行至春季"
+    ],
+    "alertsEn": [
+      "COVID-19 XFG (Stratus) is the dominant global variant in 2026",
+      "Taiwan's Influenza A H3N2/H1N1 cases peak around Lunar New Year",
+      "Norovirus spring outbreak accounts for over 80% of diarrhea-related clinic visits",
+      "Taiwan reports its first domestic human case of avian-to-human H7N7 transmission (duck farmer)",
+      "Pertussis (whooping cough) outbreak reaches a 6-year high",
+      "Nipah virus designated as a Category 5 notifiable infectious disease (April 2026)",
+      "Imported measles cases rise (from Vietnam), with 2 local clusters",
+      "Mycoplasma pneumonia continues to circulate into spring"
     ]
   },
   "treatmentBasics": {
@@ -3191,6 +5565,11 @@
     "antiAge": "骨骼、血管、肌肉、淋巴、軟骨、關節、神經、器官、皮膚",
     "skinAntiAge": "水通道蛋白、膠原蛋白、絲聚蛋白",
     "autoimmune": "ID(+) + 介素20 + 雙氫青蒿素",
-    "preTreatmentCheck": "確認 self doubt 已處理、Body/Mind/Heart/Soul/Spirit 對齊、心包經平衡"
+    "preTreatmentCheck": "確認 self doubt 已處理、Body/Mind/Heart/Soul/Spirit 對齊、心包經平衡",
+    "inflammation4signalsEn": "Ai-Mie-Yan (Love Eliminates Inflammation), inflammatory hormones (cytokines), de-inflammation, DEXA",
+    "antiAgeEn": "Bones, blood vessels, muscles, lymphatic system, cartilage, joints, nerves, organs, skin",
+    "skinAntiAgeEn": "Aquaporins, collagen, filaggrin",
+    "autoimmuneEn": "ID(+) + Interleukin-20 (IL-20) + Dihydroartemisinin",
+    "preTreatmentCheckEn": "Confirm that self-doubt has already been addressed, Body/Mind/Heart/Soul/Spirit are aligned, and the Pericardium Meridian is balanced"
   }
 }
